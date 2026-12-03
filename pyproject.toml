@@ -1,0 +1,58 @@
+[project]
+name = "rsc-toolkit"
+version = "0.1.0"
+description = "scRNA-seq analysis using rapids-singlecell"
+readme = "README.md"
+authors = [
+    { name = "johnmedgar", email = "edgarjohnmichael@gmail.com" }
+]
+requires-python = ">=3.12"
+license-files = ["LICENSE"]
+
+dependencies = [
+    "configarg",
+    "lager",
+    "scanpy[leiden]>=1.12.0",
+]
+
+[project.optional-dependencies]
+rsc-cu13 = [
+    "rapids-singlecell-cu13[rapids] ; sys_platform == 'linux'",
+]
+rsc-cu12 = [
+    "rapids-singlecell-cu12[rapids] ; sys_platform == 'linux'",
+]
+
+[[tool.uv.index]]
+name = "rsc-cu13"
+url = "https://pypi.nvidia.com/"
+explicit = true
+
+[[tool.uv.index]]
+name = "rsc-cu12"
+url = "https://pypi.nvidia.com/"
+explicit = true
+
+[tool.uv]
+conflicts = [
+    [
+        { extra = "rsc-cu13" },
+        { extra = "rsc_cu12" }
+    ]
+]
+
+
+[tool.uv.sources]
+lager = { git = "https://github.com/johnmedgar/Lager.git" }
+configarg = { git = "https://github.com/johnmedgar/ConfigArg.git" }
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
