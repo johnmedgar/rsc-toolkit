@@ -1,0 +1,85 @@
+from matplotlib.axes import Axes
+import scanpy as sc
+
+# Local imports
+from _subplots import empty_subplot
+
+def umap(
+        adata,
+        color: str | list[str] | None = None,
+        n_row: int | None = None,
+        n_col: int | None = None,
+        size: float = 5,
+        wspace: float = 0.5,
+        hspace: float = 0.25,
+        sharex: bool = False,
+        sharey: bool = False,
+        subplot_kw: dict | None = None,
+        **kwargs
+):
+    """Wrapper for scanpy.pl.umap that creates plots using matplotlib.pyplot.subplots.
+
+    Parameters
+    ----------
+    adata : anndata.AnnData
+    color : str or list of str
+        Keys for annotations of observations/cells or variables/genes, e.g., 'ann1' or ['ann1', 'ann2']. Default is None.
+    n_row : int, optional
+        Number of rows to plot. If n_row and n_col are None, a 3 column plot will be created. If one of n_row or
+        n_col are provided, the other row/column value will be adjusted for the required number of save_plots. Default is None.
+    n_col : int, optional
+        Number of columns to plot. If n_row and n_col are None, a 3 column plot will be created. If one of n_row or
+        n_col are provided, the other row/column value will be adjusted for the required number of save_plots. Default is None.
+    size : float, optional
+        Width/height of a single subplot in inches. The subplots are square. Default is 5 inches.
+    wspace : float, optional
+        Adjust the width of the space between multiple panels. Default is 0.5 inches.
+    hspace : float, optional
+        Adjust the height of the space between multiple panels. Default is 0.25 inches.
+    sharex : bool, optional
+        Subplots share the x-axis. Default is False.
+    sharey : bool, optional
+        Subplots share the y-axis. Default is False.
+    subplot_kw : dict, optional
+        A dict of parameters passed to `matplotlib.pyplot.subplots`. Default is None.
+    **kwargs :
+        Additional keyword arguments passed to scanpy.pl.umap.
+
+    Returns
+    -------
+    matplotlib.figure.Figure
+    """
+    # If single subplot with or without color, make fig and return
+    if color is None or isinstance(color, str):
+        color = [color]
+        n_plots = 1
+    # Else set rows and columns for multiple subplots
+    elif isinstance(color, (list, tuple)):
+        n_plots = len(color)
+    else:
+        raise TypeError(f"Argument color must be str or list of str, not {type(color)}")
+
+    # Construct the subplot
+    # Contains len(color) axes; any extra are deleted
+    # The axes are returned flattened
+    fig, axs = empty_subplot(
+        n_plots=n_plots,
+        n_row=n_row,
+        n_col=n_col,
+        width=size,
+        height=size,
+        wspace=wspace,
+        hspace=hspace,
+        sharex=sharex,
+        sharey=sharey,
+        subplot_kw=subplot_kw
+    )
+    # Single subplot may return Axes instead of array of Axes
+    if isinstance(axs, Axes):
+        axs = (axs,)
+
+    # Add to subplots
+    for i, c in enumerate(color):
+        sc.pl.umap(adata, color=c, ax=axs[i], show=False, **kwargs)
+
+    return fig
