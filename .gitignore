@@ -9,5 +9,8 @@ wheels/
 # Virtual environments
 .venv
 
+# Project specific
 .claude/
 data/
+tmp/
+issues.md

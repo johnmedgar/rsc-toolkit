@@ -2,7 +2,7 @@ from matplotlib.axes import Axes
 import scanpy as sc
 
 # Local imports
-from _subplots import empty_subplot
+from ._subplots import empty_subplot
 
 def umap(
         adata,
