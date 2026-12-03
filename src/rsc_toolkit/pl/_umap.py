@@ -2,7 +2,11 @@ from matplotlib.axes import Axes
 import scanpy as sc
 
 # Local imports
-from ._subplots import empty_subplot
+from ._subplots import _empty_subplot
+
+
+__all__=["umap"]
+
 
 def umap(
         adata,
@@ -14,6 +18,7 @@ def umap(
         hspace: float = 0.25,
         sharex: bool = False,
         sharey: bool = False,
+        layout: str = 'constrained',
         subplot_kw: dict | None = None,
         **kwargs
 ):
@@ -33,13 +38,15 @@ def umap(
     size : float, optional
         Width/height of a single subplot in inches. The subplots are square. Default is 5 inches.
     wspace : float, optional
-        Adjust the width of the space between multiple panels. Default is 0.5 inches.
+        The width between subplots as a fraction of the subplot width. Default is 0.5.
     hspace : float, optional
-        Adjust the height of the space between multiple panels. Default is 0.25 inches.
+        The height between subplots as a fraction of the subplot height. Default is 0.25.
     sharex : bool, optional
         Subplots share the x-axis. Default is False.
     sharey : bool, optional
         Subplots share the y-axis. Default is False.
+    layout : str, optional
+        Layout of the subplots, e.g. 'tight', 'constrained'. Default is 'constrained'.
     subplot_kw : dict, optional
         A dict of parameters passed to `matplotlib.pyplot.subplots`. Default is None.
     **kwargs :
@@ -62,18 +69,8 @@ def umap(
     # Construct the subplot
     # Contains len(color) axes; any extra are deleted
     # The axes are returned flattened
-    fig, axs = empty_subplot(
-        n_plots=n_plots,
-        n_row=n_row,
-        n_col=n_col,
-        width=size,
-        height=size,
-        wspace=wspace,
-        hspace=hspace,
-        sharex=sharex,
-        sharey=sharey,
-        subplot_kw=subplot_kw
-    )
+    fig, axs = _empty_subplot(n_plots=n_plots, n_row=n_row, n_col=n_col, width=size, height=size, wspace=wspace,
+                              hspace=hspace, sharex=sharex, sharey=sharey, layout=layout, subplot_kw=subplot_kw)
     # Single subplot may return Axes instead of array of Axes
     if isinstance(axs, Axes):
         axs = (axs,)

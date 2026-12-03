@@ -1,5 +1,7 @@
 from datetime import datetime
 
+__all__ = ["RunTime", "infer_type"]
+
 class RunTime:
     """Measures script running time"""
     def __init__(self):
@@ -14,6 +16,7 @@ class RunTime:
     def total(self) -> str:
         self._time.append(datetime.now())
         return str(self._time[-1] - self._time[0])
+
 
 # Infer argument type - int, float, str, None
 def infer_type(s):

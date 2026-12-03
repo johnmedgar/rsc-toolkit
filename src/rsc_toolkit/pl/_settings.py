@@ -1,11 +1,12 @@
 import matplotlib.pyplot as plt
-
 from typing import Any
 
-# Default max number of columns
-_DEFAULT_COLS: int = 3
 
-# Matplotlib rcParams default settings
+__all__ = ["plot_defaults","default_figsize","default_fontsize"]
+
+
+_DEFAULT_COLS: int = 3
+_PLOT_STYLE: str = 'tableau-colorblind10'
 _RCPARAMS: dict[str, Any] = {
     'figure.figsize': (5, 5),
     # Typography
@@ -31,14 +32,14 @@ _RCPARAMS: dict[str, Any] = {
     'figure.dpi': 150
 }
 
+def _default_cols() -> int:
+    return _DEFAULT_COLS
 
 def plot_defaults(
-        style: str = "tableau-colorblind10",
+        style: str|None = None,
         rcparams: dict[str,Any]|None = None,
 ) -> None:
     """Apply default plot settings to matplotlib.pyplot.rcParams.
-
-    Defaults can be modified using `rcparams`.
 
     Parameters
     ----------
@@ -49,23 +50,55 @@ def plot_defaults(
     rcparams : dict, optional
         A dict of parameters passed to `matplotlib.pyplot.rcParams.update()`. Defaults to None.
     """
-    plt.style.use(style)
+    global _PLOT_STYLE
+    if isinstance(style, str):
+        _PLOT_STYLE = style
+    plt.style.use(_PLOT_STYLE)
 
     # Update defaults with user-provided
     if isinstance(rcparams, dict):
-        rcparams = _RCPARAMS | rcparams
-    else:
-        rcparams = _RCPARAMS
+        _RCPARAMS.update(rcparams)
 
     # Set rcParams
-    plt.rcParams.update(rcparams)
+    plt.rcParams.update(_RCPARAMS)
 
-def def_figsize() -> tuple[float,float]:
+
+def default_figsize(figsize=None) -> tuple[float,float]|None:
+    """Set or get the default figure size.
+
+    Parameters
+    ----------
+    figsize : tuple[float,float], optional
+        Updates the default figure size.
+
+    Returns
+    -------
+    tuple[float,float] or None
+        When `figsize` is provided, updates the default figure size and returns None.
+        Else returns the default figure size.
+    """
+    if isinstance(figsize, (tuple, list)):
+        plot_defaults(rcparams={'figure.figsize': figsize})
+        return None
     return _RCPARAMS['figure.figsize']
 
-def def_cols() -> int:
-    return _DEFAULT_COLS
 
-def print_plot_defaults() -> None:
-    for key, val in _RCPARAMS.items():
-        print(f"{key}: {val}")
+def default_fontsize(fontsize=None) -> int|None:
+    """Set or get the default font size.
+
+    Parameters
+    ----------
+    fontsize : int, optional
+        Updates the default font size.
+
+    Returns
+    -------
+    int or None
+        When `fontsize` is provided, updates the default font size and returns None.
+        Else returns the default font size.
+    """
+    if isinstance(fontsize, int):
+        plot_defaults(rcparams={'font.size': fontsize})
+        return None
+    return _RCPARAMS['font.size']
+

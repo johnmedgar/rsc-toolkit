@@ -1,8 +1,3 @@
 
-from ._loader import read_to_adata, resolve_path, load_gene_list
+from ._loader import *
 
-__all__ = [
-    "read_to_adata",
-    "resolve_path",
-    "load_gene_list",
-]

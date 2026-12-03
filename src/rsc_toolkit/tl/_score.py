@@ -6,6 +6,9 @@ import rapids_singlecell as rsc
 #from cuml.metrics import pairwise_distances     # Installed with rsc
 
 
+__all__ = ["gene_scores"]
+
+
 @lager
 def gene_scores(
         adata,
@@ -41,10 +44,12 @@ def gene_scores(
     None
     """
     if isinstance(var_keys, str):
-        assert var_keys in adata.var, f"{var_keys} not in adata.var"
+        if not var_keys in adata.var:
+            raise KeyError(var_keys)
         var_keys = [var_keys]
     elif isinstance(var_keys, (list, tuple)):
-        assert all(var in adata.var for var in var_keys), f"{var_keys} not in adata.var"
+        if not all(var in adata.var for var in var_keys):
+            raise KeyError(var_keys)
     else:
         raise TypeError("var_keys must be a str or list")
 
@@ -65,7 +70,7 @@ def gene_scores(
             layer=use
         )
 
-    return None
+
 
 # @lager
 # def smooth_genes_scores(

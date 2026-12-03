@@ -1,21 +1,37 @@
+import logging
 import anndata
 import numpy as np
 from lager import lager
 import rapids_singlecell as rsc
 
+logger = logging.getLogger(__name__)
+
+__all__ = ["hvg_recipe"]
+
+
 def _filter_var(adata, var_key, filter_by, set_value=False):
     """Filter adata.var[var_key] by adata.var[filter_by] and assign set_value."""
-    assert var_key in adata.var, f"'{var_key}' is not a key in adata.var"
+
+    if not var_key in adata.var:
+        raise KeyError(var_key)
+
     if isinstance(filter_by, str):
-        assert filter_by in adata.var, f"'{filter_by}' is not a key in adata.var"
+        if not filter_by in adata.var:
+            raise KeyError(filter_by)
+
         adata.var.loc[adata.var[filter_by], var_key] = set_value
+
     elif isinstance(filter_by, (list,tuple)):
-        filter_by = [key for key in filter_by if key in adata.var_names]
+        if not all(key in adata.var for key in filter_by):
+            raise KeyError(filter_by)
+
+        #filter_by = [key for key in filter_by if key in adata.var_names]
+
         for key in filter_by:
             adata.var.loc[adata.var[key], var_key] = set_value
     else:
-        print(f"Warning: '{filter_by}' is not a valid type. Did not filter '{var_key}'.")
-    return None
+        logger.warning(f"'filter_by' is not a valid type: {type(filter_by)}.")
+
 
 @lager
 def _hvg_pearson_residuals(
@@ -85,7 +101,6 @@ def _hvg_pearson_residuals(
     adata.obsm['X_pca'] = adata_pca.obsm['X_pca']
     adata.uns['pca'] = adata_pca.uns['pca']
 
-    return None
 
 @lager
 def _hvg_cell_ranger(
@@ -126,10 +141,11 @@ def _hvg_cell_ranger(
                layer="log1p",
                mask="highly_variable",
                **pca_kwargs)
+
     # Remove layer if not requested to keep
     if not log:
         del adata.layers["log1p"]
-    return None
+
 
 @lager
 def _hvg_seurat(
@@ -172,7 +188,6 @@ def _hvg_seurat(
     if not log:
         del adata.layers["log1p"]
 
-    return None
 
 def hvg_recipe(
         adata: anndata.AnnData,
@@ -292,4 +307,4 @@ def hvg_recipe(
             **pca_kwargs
         )
     else:
-        raise NotImplementedError(f"Unknown hvg flavor '{flavor}'")
+        raise NotImplementedError(f"Flavor '{flavor}'")

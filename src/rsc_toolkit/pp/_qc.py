@@ -1,8 +1,14 @@
-import os
-import numbers
+import logging
 import anndata
 from lager import lager
 import rapids_singlecell as rsc
+
+
+logger = logging.getLogger(__name__)
+
+
+__all__ = ["label_genes", "split_feature_var", "qc_recipe"]
+
 
 @lager
 def label_genes(adata, **kwargs) -> None:
@@ -33,14 +39,22 @@ def label_genes(adata, **kwargs) -> None:
     """
     for k, v in kwargs.items():
         if isinstance(v, (list, tuple)):
+
             # Remove any genes from list that are not in adata
-            gene_set = [gene for gene in v if gene in adata.var_names]
+            added = [gene for gene in v if gene in adata.var_names]
+            missing = [gene for gene in v if gene not in adata.var_names]
+
             # Add as boolean series in adata.vars
-            adata.var[k] = adata.var_names.isin(gene_set)
+            adata.var[k] = adata.var_names.isin(added)
+
+            if missing:
+                logger.warning(
+                    f"{len(missing)} of {len(v)} genes not in adata: "
+                    f" {', '.join(missing)}"
+                )
         else:
             raise TypeError(f"{k} is not a list/tuple of gene names")
 
-    return None
 
 
 # @lager
@@ -114,7 +128,7 @@ def split_feature_var(
         feat_types = [elm for elm in feat_types if keep not in elm.lower()]
 
         if len(feat_types) == 0:
-            print(f"No additional features in adata.var['{var_key}'].']")
+            logger.warning(f"No additional features in adata.var['{var_key}']")
         else:
             for f in feat_types:
                 # Make key name to add to obsm
@@ -125,8 +139,8 @@ def split_feature_var(
                 adata = adata[:, adata.var['feature_types'] != f]
                 print(f"Added to adata.obsm: '{f_nm}'")
     except KeyError:
-        print(f"Key '{var_key}' not in adata.var. Available keys: {', '.join(list(adata.var.keys()))}")
-    return None
+        logger.warning(f"Key '{var_key}' not in adata.var. Available keys: {', '.join(list(adata.var.keys()))}")
+
 
 
 @lager
@@ -205,5 +219,3 @@ def qc_recipe(
                     sim_doublet_ratio = sim_doublet_ratio,
                     expected_doublet_rate = expected_doublet_rate,
                     stdev_doublet_rate = stdev_doublet_rate)
-
-    return None

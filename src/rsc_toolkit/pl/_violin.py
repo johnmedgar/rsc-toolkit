@@ -2,11 +2,15 @@ from matplotlib.axes import Axes
 import scanpy as sc
 
 # Local imports
-from ._subplots import empty_subplot
+from ._subplots import _empty_subplot
+
+
+__all__=["violin"]
+
 
 def violin(
         adata,
-        keys: str | list[str], # ["n_genes_by_counts", "total_counts", "pct_counts_mt"]
+        keys: str | list[str],
         use: str | None = None,
         n_row: int | None = None,
         n_col: int | None = None,
@@ -16,6 +20,7 @@ def violin(
         hspace: float = 0.25,
         sharex: bool = False,
         sharey: bool = False,
+        layout: str = 'constrained',
         subplot_kw: dict | None = None,
         **violin_kw
 ):
@@ -40,13 +45,15 @@ def violin(
     height : float, optional
         Height of a single subplot in inches. Default is 4 inches.
     wspace : float, optional
-        Adjust the width of the space between multiple panels. Default is 0.5 inches.
+        The width between subplots as a fraction of the subplot width. Default is 0.5.
     hspace : float, optional
-        Adjust the height of the space between multiple panels. Default is 0.25 inches.
+        The height between subplots as a fraction of the subplot height. Default is 0.25.
     sharex : bool, optional
         Subplots share the x-axis. Default is False.
     sharey : bool, optional
         Subplots share the y-axis. Default is False.
+    layout : str, optional
+        Layout of the subplots, e.g. 'tight', 'constrained'. Default is 'constrained'.
     subplot_kw : dict, optional
         A dict of parameters passed to `matplotlib.pyplot.subplots`. Default is None.
     **violin_kw :
@@ -69,8 +76,8 @@ def violin(
     # Construct the subplot
     # contains len(color) axes; any extra are deleted
     # axes are returned flattened
-    fig, axs = empty_subplot(n_plots=n_plots, n_row=n_row, n_col=n_col, width=width, height=height, wspace=wspace,
-                             hspace=hspace, sharex=sharex, sharey=sharey, subplot_kw=subplot_kw)
+    fig, axs = _empty_subplot(n_plots=n_plots, n_row=n_row, n_col=n_col, width=width, height=height, wspace=wspace,
+                              hspace=hspace, sharex=sharex, sharey=sharey, layout=layout, subplot_kw=subplot_kw)
 
     # Single subplot may return Axes instead of array of Axes
     if isinstance(axs, Axes):
