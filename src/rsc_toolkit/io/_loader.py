@@ -1,25 +1,27 @@
-from pathlib import Path
 import json
 import re
-import pandas as pd
+from pathlib import Path
+
 import anndata
+import pandas as pd
 import scanpy as sc
 from lager import lager
 
-
-__all__ = ["read_to_adata","resolve_path","load_gene_list"]
+__all__ = ["load_gene_list", "read_to_adata", "resolve_path"]
 
 
 def _parse_mtx(
-        mtx_dir: Path,
-        prefix: str|None = None,
-) -> dict|None:
+    mtx_dir: Path,
+    prefix: str | None = None,
+) -> dict | None:
     """Checks a directory for .mtx and .tsv file before reading with scanpy.read_10x_mtx"""
     # Find all .mtx, .tsv, etc. in directory
-    mtx_files = set(list(mtx_dir.glob('*.mtx')) +
-                    list(mtx_dir.glob('*.mtx.gz')) +
-                    list(mtx_dir.glob('*.tsv')) +
-                    list(mtx_dir.glob('*.tsv.gz')))
+    mtx_files = set(
+        list(mtx_dir.glob("*.mtx"))
+        + list(mtx_dir.glob("*.mtx.gz"))
+        + list(mtx_dir.glob("*.tsv"))
+        + list(mtx_dir.glob("*.tsv.gz"))
+    )
     # Just keep filenames
     mtx_files = [f.name for f in mtx_files]
 
@@ -30,36 +32,38 @@ def _parse_mtx(
     if len(mtx_files) != 3:
         return None
     # Check for expected names
-    if not any('matrix.mtx' in f for f in mtx_files):
+    if not any("matrix.mtx" in f for f in mtx_files):
         return None
-    if not any('barcodes.tsv' in f for f in mtx_files):
+    if not any("barcodes.tsv" in f for f in mtx_files):
         return None
-    if not any('features.tsv' in f for f in mtx_files):
+    if not any("features.tsv" in f for f in mtx_files):
         return None
 
     # Make dict of arguments to send to scanpy.read_10x_mtx
-    load_mtx={}
+    load_mtx = {}
     # Get prefix eg. "SAMPLE_" from "SAMPLE_matrix.mtx"
-    match = re.search(r'^(.*?)matrix\.mtx', mtx_files[0])
+    match = re.search(r"^(.*?)matrix\.mtx", mtx_files[0])
     if match:
         load_mtx["prefix"] = match.group(1)
     else:
         load_mtx["prefix"] = None
     # Check for .gz suffix
-    if mtx_files[0].endswith('.gz'):
+    if mtx_files[0].endswith(".gz"):
         load_mtx["compressed"] = True
     else:
         load_mtx["compressed"] = False
     return load_mtx
 
+
 # ----- API facing -----
+
 
 @lager
 def read_to_adata(
-        file_path: str|Path,
-        gex_only: bool = True,
-        make_unique: bool = True,
-        file_prefix: str|None = None,
+    file_path: str | Path,
+    gex_only: bool = True,
+    make_unique: bool = True,
+    file_prefix: str | None = None,
 ) -> anndata.AnnData:
     """Load file as `anndata.AnnData` object.
 
@@ -92,11 +96,12 @@ def read_to_adata(
         read_mtx = _parse_mtx(file_path, prefix=file_prefix)
         if read_mtx is None:
             raise FileNotFoundError(file_path)
-        return sc.read_10x_mtx(file_path, gex_only=gex_only, make_unique=make_unique, **read_mtx)
+        return sc.read_10x_mtx(
+            file_path, gex_only=gex_only, make_unique=make_unique, **read_mtx
+        )
 
     # Handles .h5 or .h5ad files
     elif file_path.is_file():
-
         if file_path.suffix == ".h5":
             # Load the 10x h5 file
             adata = sc.read_10x_h5(file_path, gex_only=gex_only)
@@ -114,12 +119,8 @@ def read_to_adata(
         raise FileNotFoundError(file_path)
 
 
-def resolve_path(
-        path: Path|str,
-        exists = False,
-        make = False
-) -> Path:
-    """ Resolves absolute path to a file or directory
+def resolve_path(path: Path | str, exists=False, make=False) -> Path:
+    """Resolves absolute path to a file or directory
 
     Expands "~" and returns absolute path. Optionally, checks that
     the path exists or creates it if it does not.
@@ -149,7 +150,7 @@ def resolve_path(
         path = Path(path).resolve()
 
     if exists and not path.exists():
-        raise IOError(f"Path does not exist: {path}")
+        raise OSError(f"Path does not exist: {path}")
 
     if make:
         path.mkdir(parents=True, exist_ok=True)
@@ -157,10 +158,7 @@ def resolve_path(
     return path
 
 
-def load_gene_list(
-        file_path: str|Path,
-        key: str|None = None
-) -> list:
+def load_gene_list(file_path: str | Path, key: str | None = None) -> list:
     """Read a file of gene names to a list.
 
     Accept file types are text, JSON, CSV, TSV. A JSON file can contain a list or a dict where
@@ -179,7 +177,8 @@ def load_gene_list(
     genes : list
         List of gene names.
     """
-    def _csv_to_list(f, key, sep=','):
+
+    def _csv_to_list(f, key, sep=","):
         df = pd.read_csv(file_path, sep=sep)
         if key in df:
             return df[key].tolist()
@@ -189,9 +188,8 @@ def load_gene_list(
     file_path = Path(file_path)
 
     if file_path.is_file():
-
         if file_path.suffix == ".json":
-            with open(file_path, 'r') as file:
+            with open(file_path, "r") as file:
                 genes = json.load(file)
             if isinstance(genes, dict):
                 assert key is not None, "Must provide dict key"
@@ -205,15 +203,14 @@ def load_gene_list(
 
         elif file_path.suffix == ".tsv":
             assert key is not None, "Must provide column key"
-            return _csv_to_list(file_path, key, sep='\t')
+            return _csv_to_list(file_path, key, sep="\t")
 
         elif file_path.suffix == ".csv":
             assert key is not None, "Must provide column key"
-            return _csv_to_list(file_path, key, sep=',')
+            return _csv_to_list(file_path, key, sep=",")
 
         else:
-            with open(file_path, 'r') as file:
+            with open(file_path, "r") as file:
                 return [line.strip() for line in file]
     else:
         raise FileNotFoundError(file_path)
-

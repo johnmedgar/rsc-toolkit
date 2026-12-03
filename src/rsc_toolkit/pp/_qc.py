@@ -1,13 +1,13 @@
 import logging
-import anndata
-from lager import lager
-import rapids_singlecell as rsc
 
+import anndata
+import rapids_singlecell as rsc
+from lager import lager
 
 logger = logging.getLogger(__name__)
 
 
-__all__ = ["label_genes", "split_feature_var", "qc_recipe"]
+__all__ = ["label_genes", "qc_recipe", "split_feature_var"]
 
 
 @lager
@@ -39,7 +39,6 @@ def label_genes(adata, **kwargs) -> None:
     """
     for k, v in kwargs.items():
         if isinstance(v, (list, tuple)):
-
             # Remove any genes from list that are not in adata
             added = [gene for gene in v if gene in adata.var_names]
             missing = [gene for gene in v if gene not in adata.var_names]
@@ -54,7 +53,6 @@ def label_genes(adata, **kwargs) -> None:
                 )
         else:
             raise TypeError(f"{k} is not a list/tuple of gene names")
-
 
 
 # @lager
@@ -97,9 +95,7 @@ def label_genes(adata, **kwargs) -> None:
 
 @lager
 def split_feature_var(
-        adata: anndata.AnnData,
-        var_key: str = 'feature_types',
-        keep: str = "gene"
+    adata: anndata.AnnData, var_key: str = "feature_types", keep: str = "gene"
 ) -> None:
     """For adata containing multiple modalities in adata.X, move to adata.obsm
 
@@ -136,26 +132,27 @@ def split_feature_var(
                 # Copy to obsm[f_nm]
                 adata.obsm[f_nm] = adata[:, adata.var[var_key] == f].X.copy()
                 # Remove from adata
-                adata = adata[:, adata.var['feature_types'] != f]
+                adata = adata[:, adata.var["feature_types"] != f]
                 print(f"Added to adata.obsm: '{f_nm}'")
     except KeyError:
-        logger.warning(f"Key '{var_key}' not in adata.var. Available keys: {', '.join(list(adata.var.keys()))}")
-
+        logger.warning(
+            f"Key '{var_key}' not in adata.var. Available keys: {', '.join(list(adata.var.keys()))}"
+        )
 
 
 @lager
 def qc_recipe(
-        adata: anndata.AnnData,
-        qc_metrics: dict[str,str|list|tuple] = {"mt":"MT-", "ribo":("RPS", "RPL"), "hb":"^HB[^(P)]"},
-        min_cells: int = 3,
-        min_genes: int = 100,
-        use: str | None = None, # use -> layer
-        log: bool = True,
-        # scrublet params
-        batch: str | None = None, # batch -> batch_key
-        sim_doublet_ratio: float = 2.0,
-        expected_doublet_rate: float = 0.05,
-        stdev_doublet_rate: float = 0.02,
+    adata: anndata.AnnData,
+    qc_metrics: dict[str, str | list | tuple] | None = None,
+    min_cells: int = 3,
+    min_genes: int = 100,
+    use: str | None = None,  # use -> layer
+    log: bool = True,
+    # scrublet params
+    batch: str | None = None,  # batch -> batch_key
+    sim_doublet_ratio: float = 2.0,
+    expected_doublet_rate: float = 0.05,
+    stdev_doublet_rate: float = 0.02,
 ) -> None:
     """Calculate QC metrics and filter cells/genes; doublet detection using Scrublet.
 
@@ -197,25 +194,28 @@ def qc_recipe(
     None
         Applied inplace
     """
-    # Ref:
+    if qc_metrics is None:
+        qc_metrics = {"mt": "MT-", "ribo": ("RPS", "RPL"), "hb": "^HB[^(P)]"}
+
     # Add QC vars
-    for key,val in qc_metrics.items():
+    for key, val in qc_metrics.items():
         adata.var[key] = adata.var_names.str.startswith(val)
 
     # Calculate metrics for these genes
-    rsc.pp.calculate_qc_metrics(adata,
-                                qc_vars = list(qc_metrics.keys()),
-                                layer = use,
-                                log1p = log)
+    rsc.pp.calculate_qc_metrics(
+        adata, qc_vars=list(qc_metrics.keys()), layer=use, log1p=log
+    )
 
     # Filter low cell and gene counts
-    rsc.pp.filter_cells(adata, min_genes = min_genes)
-    rsc.pp.filter_genes(adata, min_cells = min_cells)
+    rsc.pp.filter_cells(adata, min_genes=min_genes)
+    rsc.pp.filter_genes(adata, min_cells=min_cells)
 
     # Doublet detection
-    rsc.pp.scrublet(adata,
-                    batch_key = batch,
-                    #use = use, # both 'use' and 'layer' throw an error
-                    sim_doublet_ratio = sim_doublet_ratio,
-                    expected_doublet_rate = expected_doublet_rate,
-                    stdev_doublet_rate = stdev_doublet_rate)
+    rsc.pp.scrublet(
+        adata,
+        batch_key=batch,
+        # use = use, # both 'use' and 'layer' throw an error
+        sim_doublet_ratio=sim_doublet_ratio,
+        expected_doublet_rate=expected_doublet_rate,
+        stdev_doublet_rate=stdev_doublet_rate,
+    )

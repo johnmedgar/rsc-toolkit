@@ -10,7 +10,10 @@ requires-python = ">=3.12"
 license-files = ["LICENSE"]
 
 dependencies = [
+    "anndata>=0.13.4",
     "lager",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
     "scanpy[leiden]>=1.12.0",
 ]
 

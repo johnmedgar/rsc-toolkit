@@ -1,4 +1,2 @@
-
-from ._useful import *
 from ._score import *
-
+from ._useful import *

@@ -1,9 +1,10 @@
-#import numpy as np
-#from scipy.sparse import csr_matrix
-from lager import lager
+# import numpy as np
+# from scipy.sparse import csr_matrix
 import rapids_singlecell as rsc
-#import cupy as cp                               # Installed with rsc
-#from cuml.metrics import pairwise_distances     # Installed with rsc
+from lager import lager
+
+# import cupy as cp                               # Installed with rsc
+# from cuml.metrics import pairwise_distances     # Installed with rsc
 
 
 __all__ = ["gene_scores"]
@@ -11,11 +12,11 @@ __all__ = ["gene_scores"]
 
 @lager
 def gene_scores(
-        adata,
-        var_keys: str|list|tuple,
-        ctrl_size: int|None = None,
-        ctrl_as_ref: bool = True,
-        use: str | None = None,   # use -> layer
+    adata,
+    var_keys: str | list | tuple,
+    ctrl_size: int | None = None,
+    ctrl_as_ref: bool = True,
+    use: str | None = None,  # use -> layer
 ) -> None:
     """Gene scoring using `rsc.tl.score_genes`.
 
@@ -54,7 +55,7 @@ def gene_scores(
         raise TypeError("var_keys must be a str or list")
 
     for nm in var_keys:
-        genes = adata.var_names[adata.var[nm]==True].tolist()
+        genes = adata.var_names[adata.var[nm] == True].tolist()
 
         if ctrl_size is None:
             cs = len(genes)
@@ -67,9 +68,8 @@ def gene_scores(
             ctrl_size=cs,
             ctrl_as_ref=ctrl_as_ref,
             score_name=nm,
-            layer=use
+            layer=use,
         )
-
 
 
 # @lager
@@ -261,4 +261,3 @@ def gene_scores(
 #     adata.obs[growth_key] = b - d
 #
 #     return None
-

@@ -1,5 +1,2 @@
-
-from ._qc import *
 from ._hvg import *
-
-
+from ._qc import *

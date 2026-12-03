@@ -2,8 +2,10 @@ from datetime import datetime
 
 __all__ = ["RunTime", "infer_type"]
 
+
 class RunTime:
     """Measures script running time"""
+
     def __init__(self):
         self._time = [datetime.now()]
 

@@ -21,23 +21,7 @@ def _empty_subplot(
     layout: str | None = "constrained",
     subplot_kw: dict[str, Any] | None = None,
 ) -> tuple:
-    """
-    Parameters
-    ----------
-    n_plots : int, optional
-    n_row : int, optional
-    n_col : int, optional
-    width : float, optional
-    height : float, optional
-    wspace : float, optional
-    hspace : float, optional
-    sharex : bool, optional
-    sharey : bool, optional
-    aspect : float, optional
-    layout : str, optional
-    subplot_kw : dict, optional
-
-    """
+    """Create an empty subplot to be filled by other functions"""
 
     assert isinstance(n_plots, int)
 

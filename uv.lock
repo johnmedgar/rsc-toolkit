@@ -2,52 +2,50 @@ version = 1
 revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
-    "python_full_version >= '3.15' and platform_machine == 'aarch64' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and platform_machine == 'x86_64' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and platform_machine != 'aarch64' and platform_machine != 'x86_64' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
 ]
 conflicts = [[
-    { package = "rsc-toolkit", extra = "rsc-cu12" },
-    { package = "rsc-toolkit", extra = "rsc-cu13" },
+    { package = "rsc-toolkit", extra = "cu12" },
+    { package = "rsc-toolkit", extra = "cu13" },
 ]]
 
 [[package]]
@@ -64,14 +62,14 @@ name = "aiohttp"
 version = "3.14.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "aiohappyeyeballs", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "aiosignal", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "attrs", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "frozenlist", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "multidict", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "propcache", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' and ((sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-rsc-cu13')) or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "yarl", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "aiohappyeyeballs", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "aiosignal", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "attrs", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "frozenlist", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "multidict", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "propcache", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13' and ((sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-cu12') or (sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-cu13')) or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "yarl", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/6c/4c/bdccd81e9ee225b69c60e7766c9a5b05364f118f4d383713b89a682d772d/aiohttp-3.14.5.tar.gz", hash = "sha256:5558a7f5a05af9ecf744af91e5baefc436f93c9333e656c27ec253f9a6bbe178", size = 8078052, upload-time = "2026-10-11T01:05:12.408Z" }
 wheels = [
@@ -206,8 +204,8 @@ name = "aiosignal"
 version = "1.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "frozenlist", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' and ((sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-rsc-cu13')) or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "frozenlist", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13' and ((sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-cu12') or (sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-cu13')) or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/61/62/06741b579156360248d1ec624842ad0edf697050bbaf7c3e46394e106ad1/aiosignal-1.4.0.tar.gz", hash = "sha256:f47eecd9468083c2029cc99945502cb7708b082c232f9aca65da147157b251c7", size = 25007, upload-time = "2025-07-03T22:54:43.528Z" }
 wheels = [
@@ -332,15 +330,15 @@ name = "bokeh"
 version = "3.9.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "contourpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "jinja2", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "narwhals", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "pillow", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "pyyaml", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "tornado", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "xyzservices", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "contourpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "jinja2", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "narwhals", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "pillow", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "pyyaml", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "tornado", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "xyzservices", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/dd/6f/262b649ad2fdd5ed23341452eebfa669a73b0e0c739a369204d02ee2e201/bokeh-3.9.2.tar.gz", hash = "sha256:5be30d105b329d7d2ab1cb92f51e6bd44e23f0fe21ab8d49594b220b2ab11632", size = 5751825, upload-time = "2026-07-25T16:57:56.207Z" }
 wheels = [
@@ -354,26 +352,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/70/8f/a366660659cbbb76e9667021694495a74d4078074320cd6d757aeaa79fa2/cachetools-8.0.5.tar.gz", hash = "sha256:cc2dbc2ee6c37e275b479eb2d3600582ac084a2018c19d2365be32f039264300", size = 55050, upload-time = "2026-12-01T22:56:24.833Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/57/5b/ccd719f903d8b6afef153162b51d90fb39fd3fa839203f717b61b6bf1594/cachetools-8.0.5-py3-none-any.whl", hash = "sha256:bfde872a3964b249d4d8ff61a426010e44b2fa95c1984685831f84ceb678dca6", size = 19843, upload-time = "2026-12-01T22:56:23.294Z" },
-]
-
-[[package]]
-name = "celltypist"
-version = "1.7.1"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "click" },
-    { name = "leidenalg" },
-    { name = "numpy" },
-    { name = "openpyxl" },
-    { name = "pandas" },
-    { name = "requests" },
-    { name = "scanpy", version = "1.12.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
-    { name = "scanpy", version = "1.13.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
-    { name = "scikit-learn" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/d9/4d/947ca18ecfd80fb2d7ce18d6f6bb2c23f5a45e09a6e7579a7fa69c782315/celltypist-1.7.1.tar.gz", hash = "sha256:6ffaebc0f296d24785ffce25951ad70a00553bd8d06aff2f55f98251b739ce00", size = 6676736, upload-time = "2025-06-25T21:14:58.406Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/92/6c/12f14d20ccd49bfe8709cebd1b77a244f019e44a8702d3962021b618812e/celltypist-1.7.1-py3-none-any.whl", hash = "sha256:3953f96a4476ed1dd2807446d97d3945e8905bbdac6bfef0d20b84a9a00d1101", size = 7331762, upload-time = "2025-06-25T21:14:56.669Z" },
 ]
 
 [[package]]
@@ -544,14 +522,6 @@ wheels = [
 ]
 
 [[package]]
-name = "configarg"
-version = "0.1.1"
-source = { git = "https://github.com/johnmedgar/ConfigArg.git#10194db62cf5c2adc1ef8ee6fc327836018a2694" }
-dependencies = [
-    { name = "dotdot" },
-]
-
-[[package]]
 name = "contourpy"
 version = "1.4.0"
 source = { registry = "https://pypi.org/simple" }
@@ -642,7 +612,7 @@ resolution-markers = [
     "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
-    { name = "cuda-pathfinder", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-pathfinder", marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/e6/07/6ed9adde0d91573e4397a597ca6ebc0cbb5ce7afab7ba857e8e99db87629/cuda_bindings-12.9.11-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:2188d81b9c3a495691503bc527e018419a9c7ed8b822b2c02d2e0721da55348c", size = 5382870, upload-time = "2026-11-20T16:52:28.367Z" },
@@ -685,7 +655,7 @@ resolution-markers = [
     "python_full_version < '3.13' and sys_platform == 'linux'",
 ]
 dependencies = [
-    { name = "cuda-pathfinder", marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-pathfinder", marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b9/a6/13d14600381bdbfe55dfc35564e4bf4a208f169ee9f6cbeb356564268aff/cuda_bindings-13.5.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:40eadfad6ae1554f8c1aa456620a85a49a275fc902f2c6dd93ee8c488b2c5e9f", size = 7354398, upload-time = "2026-11-05T12:06:03.542Z" },
@@ -716,7 +686,7 @@ wheels = [
 
 [package.optional-dependencies]
 all = [
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cufile", "nvfatbin", "nvjitlink", "nvrtc", "nvvm"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cufile", "nvfatbin", "nvjitlink", "nvrtc", "nvvm"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "nvidia-cudla", marker = "platform_machine == 'aarch64' and sys_platform == 'linux'" },
 ]
 
@@ -725,8 +695,8 @@ name = "cuda-core"
 version = "1.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cuda-pathfinder", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-pathfinder", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/7b/8e/81b302f48180519ca8b095ac31c79a00508f4c7f1b27b4eb005e95055f96/cuda_core-1.3.1-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:7461cd981e1ac4f942f15560a79f74a1320957e3d052a499fa931a662826d643", size = 6780842, upload-time = "2026-11-18T21:36:25.233Z" },
@@ -757,11 +727,11 @@ wheels = [
 
 [package.optional-dependencies]
 cu12 = [
-    { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, extra = ["all"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, extra = ["all"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
 ]
 cu13 = [
-    { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["all"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["all"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
 ]
 
@@ -895,12 +865,12 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "fsspec", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "libcudf-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "numba", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "numba-cuda", extra = ["cu12"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
-    { name = "numba-cuda-mlir", extra = ["cu12"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "numba-cuda", extra = ["cu12"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
+    { name = "numba-cuda-mlir", extra = ["cu12"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "nvtx", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -922,12 +892,12 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools", marker = "sys_platform == 'linux'" },
     { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
-    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "fsspec", marker = "sys_platform == 'linux'" },
     { name = "libcudf-cu13", marker = "sys_platform == 'linux'" },
     { name = "numba", marker = "sys_platform == 'linux'" },
-    { name = "numba-cuda", extra = ["cu13"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "numba-cuda-mlir", extra = ["cu13"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "numba-cuda", extra = ["cu13"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "numba-cuda-mlir", extra = ["cu13"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "numpy", marker = "sys_platform == 'linux'" },
     { name = "nvtx", marker = "sys_platform == 'linux'" },
     { name = "packaging", marker = "sys_platform == 'linux'" },
@@ -949,10 +919,10 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "cudf-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "dask-cuda", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "dask-cudf-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "fsspec", extra = ["http"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "fsspec", extra = ["http"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "libcugraph-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "numba", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -976,10 +946,10 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
     { name = "cudf-cu13", marker = "sys_platform == 'linux'" },
-    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "dask-cuda", marker = "sys_platform == 'linux'" },
     { name = "dask-cudf-cu13", marker = "sys_platform == 'linux'" },
-    { name = "fsspec", extra = ["http"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "fsspec", extra = ["http"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "libcugraph-cu13", marker = "sys_platform == 'linux'" },
     { name = "numba", marker = "sys_platform == 'linux'" },
     { name = "numpy", marker = "sys_platform == 'linux'" },
@@ -1002,13 +972,13 @@ version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cufft", "curand", "cusolver", "cusparse"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cufft", "curand", "cusolver", "cusparse"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "cudf-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "joblib", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "libcuml-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "numba", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "numba-cuda", extra = ["cu12"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "numba-cuda", extra = ["cu12"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "nvforest-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "nvidia-nvjitlink-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -1031,13 +1001,13 @@ version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cufft", "curand", "cusolver", "cusparse"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cufft", "curand", "cusolver", "cusparse"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "cudf-cu13", marker = "sys_platform == 'linux'" },
-    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "joblib", marker = "sys_platform == 'linux'" },
     { name = "libcuml-cu13", marker = "sys_platform == 'linux'" },
     { name = "numba", marker = "sys_platform == 'linux'" },
-    { name = "numba-cuda", extra = ["cu13"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "numba-cuda", extra = ["cu13"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "numpy", marker = "sys_platform == 'linux'" },
     { name = "nvforest-cu13", marker = "sys_platform == 'linux'" },
     { name = "nvidia-nvjitlink", marker = "sys_platform == 'linux'" },
@@ -1079,7 +1049,7 @@ wheels = [
 
 [package.optional-dependencies]
 ctk = [
-    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cudart", "cufft", "curand", "cusolver", "cusparse", "nvrtc"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cudart", "cufft", "curand", "cusolver", "cusparse", "nvrtc"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
 ]
 
 [[package]]
@@ -1111,7 +1081,7 @@ wheels = [
 
 [package.optional-dependencies]
 ctk = [
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cudart", "cufft", "curand", "cusolver", "cusparse", "nvrtc"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cudart", "cufft", "curand", "cusolver", "cusparse", "nvrtc"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 
 [[package]]
@@ -1158,13 +1128,13 @@ name = "dask"
 version = "2026.7.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "click", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "cloudpickle", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "fsspec", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "partd", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "pyyaml", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "toolz", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "click", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "cloudpickle", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "fsspec", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "partd", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "pyyaml", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "toolz", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d6/39/cbd21c9133d02b4e60899ed466ad5e876553ea68ebffee6209e7dcafc8d4/dask-2026.7.1.tar.gz", hash = "sha256:5727484427665f051e86bf87d021a64d6411141cdc8a20bfe3c1ad2968cc06b7", size = 11548794, upload-time = "2026-07-14T01:06:22.46Z" }
 wheels = [
@@ -1176,13 +1146,13 @@ name = "dask-cuda"
 version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "click", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "cuda-core", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "nvidia-ml-py", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "pandas", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "rapids-dask-dependency", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "zict", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "click", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "cuda-core", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "nvidia-ml-py", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "pandas", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "rapids-dask-dependency", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "zict", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/f3/2c/e113ad9cea853b2eadb6d9aa9b7ce90b0575807720d3157d32adde71ab5e/dask_cuda-26.10.0-py3-none-manylinux_2_28_aarch64.manylinux_2_28_x86_64.whl", hash = "sha256:4cb727d19bca6f6b770416bd07f439b9af1b19886f4bcf17b877b28235c519fb", size = 115575, upload-time = "2026-10-08T17:18:35.712Z" },
@@ -1194,7 +1164,7 @@ version = "26.10.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cudf-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "fsspec", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "nvidia-ml-py", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -1211,7 +1181,7 @@ version = "26.10.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cudf-cu13", marker = "sys_platform == 'linux'" },
-    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "fsspec", marker = "sys_platform == 'linux'" },
     { name = "numpy", marker = "sys_platform == 'linux'" },
     { name = "nvidia-ml-py", marker = "sys_platform == 'linux'" },
@@ -1227,20 +1197,20 @@ name = "distributed"
 version = "2026.7.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "click", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "cloudpickle", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "dask", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "jinja2", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "locket", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "msgpack", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "psutil", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "pyyaml", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "sortedcontainers", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "tblib", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "toolz", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "tornado", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "zict", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "click", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "cloudpickle", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "dask", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "jinja2", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "locket", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "msgpack", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "psutil", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "pyyaml", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "sortedcontainers", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "tblib", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "toolz", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "tornado", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "zict", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/a9/e4/567125e6f2f504a6b1e37e3aecd936cf61b662c09e6e79270bd37c93f703/distributed-2026.7.1.tar.gz", hash = "sha256:f7c48ab6961734874521574d75898466703bce93f22f0cff5872c7e4ac6425d4", size = 2461209, upload-time = "2026-07-14T01:20:55.349Z" }
 wheels = [
@@ -1278,7 +1248,7 @@ name = "docrep"
 version = "0.3.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "six", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "six", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/44/8e/250fab1cafeea43f4eb11f1d64cd6313f639965ff62cb0d9da3883655781/docrep-0.3.2.tar.gz", hash = "sha256:ed8a17e201abd829ef8da78a0b6f4d51fb99a4cbd0554adbed3309297f964314", size = 33197, upload-time = "2021-02-16T09:01:50.183Z" }
 
@@ -1295,34 +1265,20 @@ wheels = [
 ]
 
 [[package]]
-name = "dotdot"
-version = "0.1.2"
-source = { git = "https://github.com/johnmedgar/dot-dot.git#30f917d835a701bdb35792c84a816eb9660fc52f" }
-
-[[package]]
-name = "et-xmlfile"
-version = "2.0.0"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d3/38/af70d7ab1ae9d4da450eeec1fa3918940a5fafb9055e934af8d6eb0c2313/et_xmlfile-2.0.0.tar.gz", hash = "sha256:dab3f4764309081ce75662649be815c4c9081e88f0837825f90fd28317d4da54", size = 17234, upload-time = "2024-10-25T17:25:40.039Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/c1/8b/5fe2cc11fee489817272089c4203e679c63b570a5aaeb18d852ae3cbba6a/et_xmlfile-2.0.0-py3-none-any.whl", hash = "sha256:7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa", size = 18059, upload-time = "2024-10-25T17:25:39.051Z" },
-]
-
-[[package]]
 name = "fast-array-utils"
 version = "1.5.1"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
 ]
 dependencies = [
     { name = "array-api-compat" },
@@ -1346,38 +1302,36 @@ name = "fast-array-utils"
 version = "1.6.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.15' and platform_machine == 'aarch64' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and platform_machine == 'x86_64' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and platform_machine != 'aarch64' and platform_machine != 'x86_64' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
 ]
 dependencies = [
     { name = "array-api-compat" },
@@ -1577,7 +1531,7 @@ wheels = [
 
 [package.optional-dependencies]
 http = [
-    { name = "aiohttp", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "aiohttp", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 
 [[package]]
@@ -1685,8 +1639,8 @@ name = "imageio"
 version = "2.38.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "pillow", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "pillow", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/f1/be/027f866037034c8ccc1791a3df6d630d2e454233f7ba09fbff76ce5aed81/imageio-2.38.2.tar.gz", hash = "sha256:62e338ea5c19a5547521b3b590a8a9ed1177e5d6c3fd1df076029053eacc73ca", size = 404125, upload-time = "2026-11-16T08:43:45.488Z" }
 wheels = [
@@ -1716,7 +1670,7 @@ name = "jinja2"
 version = "3.1.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "markupsafe", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "markupsafe", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/df/bf/f7da0350254c0ed7c72f3e33cef02e048281fec7ecec5f032d4aac52226b/jinja2-3.1.6.tar.gz", hash = "sha256:0137fb05990d35f1275a587e9aee6d56da821fc83491a0fb838183be43f66d6d", size = 245115, upload-time = "2025-03-05T20:05:02.478Z" }
 wheels = [
@@ -1858,7 +1812,7 @@ name = "lazy-loader"
 version = "0.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/19/8c/0f2ff2a8b7513e68871a74740c17a504b0488c679b379e6445ebb7bd78dc/lazy_loader-0.6.tar.gz", hash = "sha256:2f4b7824d6401958639008a0cae20c776b61dff619accd6890693e2de8260167", size = 18438, upload-time = "2026-09-21T21:31:32.982Z" }
 wheels = [
@@ -1900,7 +1854,7 @@ version = "26.10.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-pathfinder", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["nvrtc"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["nvrtc"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "libkvikio-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "librmm-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "nvidia-libnvcomp-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -1918,7 +1872,7 @@ version = "26.10.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-pathfinder", marker = "sys_platform == 'linux'" },
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["nvrtc"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["nvrtc"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "libkvikio-cu13", marker = "sys_platform == 'linux'" },
     { name = "librmm-cu13", marker = "sys_platform == 'linux'" },
     { name = "nvidia-libnvcomp-cu13", marker = "sys_platform == 'linux'" },
@@ -1935,7 +1889,7 @@ name = "libcugraph-cu12"
 version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "libcuvs-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "libraft-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "librmm-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -1950,7 +1904,7 @@ name = "libcugraph-cu13"
 version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "libcuvs-cu13", marker = "sys_platform == 'linux'" },
     { name = "libraft-cu13", marker = "sys_platform == 'linux'" },
     { name = "librmm-cu13", marker = "sys_platform == 'linux'" },
@@ -1965,7 +1919,7 @@ name = "libcuml-cu12"
 version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cufft", "curand", "cusolver", "cusparse"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cufft", "curand", "cusolver", "cusparse"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "libcuvs-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "libnvforest-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "libraft-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -1983,7 +1937,7 @@ name = "libcuml-cu13"
 version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cufft", "curand", "cusolver", "cusparse"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "cufft", "curand", "cusolver", "cusparse"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "libcuvs-cu13", marker = "sys_platform == 'linux'" },
     { name = "libnvforest-cu13", marker = "sys_platform == 'linux'" },
     { name = "libraft-cu13", marker = "sys_platform == 'linux'" },
@@ -2002,7 +1956,7 @@ version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-pathfinder", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse", "nvrtc"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse", "nvrtc"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "libkvikio-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "libraft-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "librmm-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -2020,7 +1974,7 @@ version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-pathfinder", marker = "sys_platform == 'linux'" },
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse", "nvrtc"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse", "nvrtc"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "libkvikio-cu13", marker = "sys_platform == 'linux'" },
     { name = "libraft-cu13", marker = "sys_platform == 'linux'" },
     { name = "librmm-cu13", marker = "sys_platform == 'linux'" },
@@ -2038,7 +1992,7 @@ version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-pathfinder", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cufile"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cufile"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "nvidia-cufile-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "rapids-logger", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
 ]
@@ -2053,7 +2007,7 @@ version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-pathfinder", marker = "sys_platform == 'linux'" },
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cufile"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cufile"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "rapids-logger", marker = "sys_platform == 'linux'" },
 ]
 wheels = [
@@ -2094,7 +2048,7 @@ name = "libraft-cu12"
 version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "librmm-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "nvidia-nvjitlink-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "rapids-logger", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -2109,7 +2063,7 @@ name = "libraft-cu13"
 version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cublas", "curand", "cusolver", "cusparse"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "librmm-cu13", marker = "sys_platform == 'linux'" },
     { name = "nvidia-nvjitlink", marker = "sys_platform == 'linux'" },
     { name = "rapids-logger", marker = "sys_platform == 'linux'" },
@@ -2325,7 +2279,7 @@ name = "markdown-it-py"
 version = "4.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "mdurl", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "mdurl", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz", hash = "sha256:91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa", size = 242701, upload-time = "2026-11-10T16:18:30.467Z" }
 wheels = [
@@ -2918,12 +2872,12 @@ name = "numba-cuda"
 version = "0.30.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
-    { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "cuda-core", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "cuda-pathfinder", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "numba", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
+    { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "cuda-core", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "cuda-pathfinder", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "numba", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/7c/14/47b329af0047e27e1f0fe2a2f5544f5c6660a01e1a1e0fe8445dddd5747f/numba_cuda-0.30.4-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:d363e80f0e98d3e6616ced13f226b0e70295085ad97f682c2259eac3ecd1d052", size = 1902336, upload-time = "2026-07-03T03:50:05.839Z" },
@@ -2940,12 +2894,12 @@ wheels = [
 [package.optional-dependencies]
 cu12 = [
     { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cccl", "cudart", "nvcc", "nvrtc"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cccl", "cudart", "nvcc", "nvrtc"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "nvidia-nvjitlink-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
 ]
 cu13 = [
     { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cccl", "cudart", "nvrtc", "nvvm"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cccl", "cudart", "nvrtc", "nvvm"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "nvidia-nvjitlink", marker = "sys_platform == 'linux'" },
 ]
 
@@ -2954,11 +2908,11 @@ name = "numba-cuda-mlir"
 version = "0.6.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
-    { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "cuda-core", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "cuda-pathfinder", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
+    { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "cuda-core", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "cuda-pathfinder", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/6f/4d/956bde03975521130c6fdb32e4c1fc4fc1b808910da2a277d7c2d6bd91b1/numba_cuda_mlir-0.6.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9a36e343d8003e8f37c671a31ab078b2cf01bd94f1fa771415481e3b892b8ab9", size = 60540675, upload-time = "2026-11-24T22:22:49.087Z" },
@@ -2990,14 +2944,14 @@ wheels = [
 [package.optional-dependencies]
 cu12 = [
     { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cuda-core", extra = ["cu12"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
-    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cudart", "nvcc", "nvrtc"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cuda-core", extra = ["cu12"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
+    { name = "cuda-toolkit", version = "12.9.2.0", source = { registry = "https://pypi.org/simple" }, extra = ["cudart", "nvcc", "nvrtc"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "nvidia-nvjitlink-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
 ]
 cu13 = [
     { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
-    { name = "cuda-core", extra = ["cu13"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cudart", "nvcc", "nvrtc"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cuda-core", extra = ["cu13"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "cuda-toolkit", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, extra = ["cudart", "nvcc", "nvrtc"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "nvidia-nvjitlink", marker = "sys_platform == 'linux'" },
 ]
 
@@ -3100,7 +3054,7 @@ version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-bindings", version = "12.9.11", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "libnvforest-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "pylibraft-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -3118,7 +3072,7 @@ version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cuda-bindings", version = "13.5.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
-    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "libnvforest-cu13", marker = "sys_platform == 'linux'" },
     { name = "numpy", marker = "sys_platform == 'linux'" },
     { name = "pylibraft-cu13", marker = "sys_platform == 'linux'" },
@@ -3514,18 +3468,6 @@ wheels = [
 ]
 
 [[package]]
-name = "openpyxl"
-version = "3.1.5"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "et-xmlfile" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/3d/f9/88d94a75de065ea32619465d2f77b29a0469500e99012523b91cc4141cd1/openpyxl-3.1.5.tar.gz", hash = "sha256:cf0e3cf56142039133628b5acffe8ef0c12bc902d2aadd3e0fe5878dc08d1050", size = 186464, upload-time = "2024-06-28T14:03:44.161Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/c0/da/977ded879c29cbd04de313843e76868e6e13408a94ed6b987245dc7c8506/openpyxl-3.1.5-py2.py3-none-any.whl", hash = "sha256:5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2", size = 250910, upload-time = "2024-06-28T14:03:41.161Z" },
-]
-
-[[package]]
 name = "packaging"
 version = "26.4"
 source = { registry = "https://pypi.org/simple" }
@@ -3601,8 +3543,8 @@ name = "partd"
 version = "1.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "locket", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "toolz", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "locket", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "toolz", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/b2/3a/3f06f34820a31257ddcabdfafc2672c5816be79c7e353b02c1f318daa7d4/partd-1.4.2.tar.gz", hash = "sha256:d022c33afbdc8405c226621b015e8067888173d85f7f5ecebb3cafed9a20f02c", size = 21029, upload-time = "2024-05-06T19:51:41.945Z" }
 wheels = [
@@ -4111,7 +4053,7 @@ name = "pylibcugraph-cu12"
 version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "libcugraph-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "pylibraft-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
@@ -4127,7 +4069,7 @@ name = "pylibcugraph-cu13"
 version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "libcugraph-cu13", marker = "sys_platform == 'linux'" },
     { name = "numpy", marker = "sys_platform == 'linux'" },
     { name = "pylibraft-cu13", marker = "sys_platform == 'linux'" },
@@ -4334,9 +4276,9 @@ name = "rapids-dask-dependency"
 version = "26.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "bokeh", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "dask", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "distributed", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "bokeh", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "dask", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "distributed", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/7e/bd/324c36337134d7cfd7d41e4214f75d063823e9455cd4242b0c7afe311fb4/rapids_dask_dependency-26.10.0-py3-none-any.whl", hash = "sha256:a269411e5e15d4e2cd19faa8476fb997ec09a7e149fa70e50a07d20e2c44ef69", size = 10304, upload-time = "2026-10-08T17:21:05.947Z" },
@@ -4361,13 +4303,13 @@ dependencies = [
     { name = "natsort", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "pandas", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "scanpy", version = "1.12.6", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
-    { name = "scanpy", version = "1.13.0", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "scanpy", version = "1.12.6", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
+    { name = "scanpy", version = "1.13.0", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "scikit-image", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "scikit-learn", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "scikit-misc", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "scipy", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "scverse-misc", extra = ["settings"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "scverse-misc", extra = ["settings"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "statsmodels", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "tqdm", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
 ]
@@ -4381,7 +4323,7 @@ rapids = [
     { name = "cudf-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "cugraph-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
     { name = "cuml-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
-    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "cupy-cuda12x", extra = ["ctk"], marker = "(sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "cuvs-cu12", marker = "sys_platform != 'emscripten' and sys_platform != 'win32'" },
 ]
 
@@ -4395,13 +4337,13 @@ dependencies = [
     { name = "natsort", marker = "sys_platform == 'linux'" },
     { name = "numpy", marker = "sys_platform == 'linux'" },
     { name = "pandas", marker = "sys_platform == 'linux'" },
-    { name = "scanpy", version = "1.12.6", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-rsc-cu13') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
-    { name = "scanpy", version = "1.13.0", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-rsc-cu13') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+    { name = "scanpy", version = "1.12.6", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.13' and sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-cu13') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
+    { name = "scanpy", version = "1.13.0", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.13' and sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-cu13') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
     { name = "scikit-image", marker = "sys_platform == 'linux'" },
     { name = "scikit-learn", marker = "sys_platform == 'linux'" },
     { name = "scikit-misc", marker = "sys_platform == 'linux'" },
     { name = "scipy", marker = "sys_platform == 'linux'" },
-    { name = "scverse-misc", extra = ["settings"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "scverse-misc", extra = ["settings"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "statsmodels", marker = "sys_platform == 'linux'" },
     { name = "tqdm", marker = "sys_platform == 'linux'" },
 ]
@@ -4415,7 +4357,7 @@ rapids = [
     { name = "cudf-cu13", marker = "sys_platform == 'linux'" },
     { name = "cugraph-cu13", marker = "sys_platform == 'linux'" },
     { name = "cuml-cu13", marker = "sys_platform == 'linux'" },
-    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "cupy-cuda13x", extra = ["ctk"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
     { name = "cuvs-cu13", marker = "sys_platform == 'linux'" },
 ]
 
@@ -4439,8 +4381,8 @@ name = "rich"
 version = "15.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "markdown-it-py", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "pygments", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "markdown-it-py", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "pygments", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/c0/8f/0722ca900cc807c13a6a0c696dacf35430f72e0ec571c4275d2371fca3e9/rich-15.0.0.tar.gz", hash = "sha256:edd07a4824c6b40189fb7ac9bc4c52536e9780fbbfbddf6f1e2502c31b068c36", size = 230680, upload-time = "2026-04-12T08:24:00.75Z" }
 wheels = [
@@ -4480,19 +4422,20 @@ name = "rsc-toolkit"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "celltypist" },
-    { name = "configarg" },
+    { name = "anndata" },
     { name = "lager" },
+    { name = "matplotlib" },
+    { name = "numpy" },
     { name = "scanpy", version = "1.12.6", source = { registry = "https://pypi.org/simple" }, extra = ["leiden"], marker = "python_full_version < '3.13'" },
     { name = "scanpy", version = "1.13.0", source = { registry = "https://pypi.org/simple" }, extra = ["leiden"], marker = "python_full_version >= '3.13'" },
 ]
 
 [package.optional-dependencies]
-rsc-cu12 = [
-    { name = "rapids-singlecell-cu12", extra = ["rapids"], marker = "(sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-rsc-cu12') or (extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13')" },
+cu12 = [
+    { name = "rapids-singlecell-cu12", extra = ["rapids"], marker = "(sys_platform == 'linux' and extra == 'extra-11-rsc-toolkit-cu12') or (extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13')" },
 ]
-rsc-cu13 = [
-    { name = "rapids-singlecell-cu13", extra = ["rapids"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-rsc-cu12') and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+cu13 = [
+    { name = "rapids-singlecell-cu13", extra = ["rapids"], marker = "(sys_platform == 'linux' or extra == 'extra-11-rsc-toolkit-cu12') and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 
 [package.dev-dependencies]
@@ -4504,14 +4447,15 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "celltypist", specifier = ">=1.7.1" },
-    { name = "configarg", git = "https://github.com/johnmedgar/ConfigArg.git" },
+    { name = "anndata", specifier = ">=0.13.4" },
     { name = "lager", git = "https://github.com/johnmedgar/Lager.git" },
-    { name = "rapids-singlecell-cu12", extras = ["rapids"], marker = "sys_platform == 'linux' and extra == 'rsc-cu12'" },
-    { name = "rapids-singlecell-cu13", extras = ["rapids"], marker = "sys_platform == 'linux' and extra == 'rsc-cu13'" },
+    { name = "matplotlib", specifier = ">=3.11.2" },
+    { name = "numpy", specifier = ">=2.4.6" },
+    { name = "rapids-singlecell-cu12", extras = ["rapids"], marker = "sys_platform == 'linux' and extra == 'cu12'" },
+    { name = "rapids-singlecell-cu13", extras = ["rapids"], marker = "sys_platform == 'linux' and extra == 'cu13'" },
     { name = "scanpy", extras = ["leiden"], specifier = ">=1.12.0" },
 ]
-provides-extras = ["rsc-cu13", "rsc-cu12"]
+provides-extras = ["cu13", "cu12"]
 
 [package.metadata.requires-dev]
 dev = [
@@ -4550,16 +4494,16 @@ name = "scanpy"
 version = "1.12.6"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
 ]
 dependencies = [
     { name = "anndata" },
@@ -4603,38 +4547,36 @@ name = "scanpy"
 version = "1.13.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.15' and platform_machine == 'aarch64' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and platform_machine == 'x86_64' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and platform_machine != 'aarch64' and platform_machine != 'x86_64' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-rsc-cu12' and extra != 'extra-11-rsc-toolkit-rsc-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'linux' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform == 'emscripten' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
+    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-11-rsc-toolkit-cu12' and extra != 'extra-11-rsc-toolkit-cu13'",
 ]
 dependencies = [
     { name = "anndata" },
@@ -4677,14 +4619,14 @@ name = "scikit-image"
 version = "0.26.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "imageio", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "lazy-loader", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "networkx", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "pillow", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "scipy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "tifffile", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "imageio", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "lazy-loader", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "networkx", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "pillow", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "scipy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "tifffile", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/a1/b4/2528bb43c67d48053a7a649a9666432dc307d66ba02e3a6d5c40f46655df/scikit_image-0.26.0.tar.gz", hash = "sha256:f5f970ab04efad85c24714321fcc91613fcb64ef2a892a13167df2f3e59199fa", size = 22729739, upload-time = "2025-12-20T17:12:21.824Z" }
 wheels = [
@@ -4786,7 +4728,7 @@ name = "scikit-misc"
 version = "0.5.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/8b/29/c82e425df0eccad26583225c2fc44470dfb5f731e111d37794a92aa8df93/scikit_misc-0.5.3.tar.gz", hash = "sha256:ae1bd75c9f903295dd4e90af8d28d09d31a5e6432909f89927da231b3fbcc1e1", size = 400214, upload-time = "2026-10-05T13:58:49.337Z" }
 wheels = [
@@ -5035,7 +4977,7 @@ name = "tifffile"
 version = "2026.11.26"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d1/d7/d1f14418e759dca772b49c3fbc9319d686cb1bdb26b2326896600ecd4a7d/tifffile-2026.11.26.tar.gz", hash = "sha256:1ae33db235b269809a1e18e123fbaf19aca8adfbc624b92ab10e83d15b0f12a0", size = 462559, upload-time = "2026-11-27T02:01:19.779Z" }
 wheels = [
@@ -5118,9 +5060,9 @@ name = "treelite"
 version = "4.8.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "scipy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "numpy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "packaging", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "scipy", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/e2/b7/4174199d6fba8168fc46be13d1cf45b59439a1579c3ef4d089dd2497c441/treelite-4.8.1.tar.gz", hash = "sha256:ef2afee74af4785e0b0f93b2f5c76fede77f367881bad0ef10dedc233bf7f745", size = 112846, upload-time = "2026-10-27T18:38:35.51Z" }
 wheels = [
@@ -5308,9 +5250,9 @@ name = "yarl"
 version = "1.25.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "idna", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "multidict", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
-    { name = "propcache", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-rsc-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-rsc-cu12' or extra == 'extra-11-rsc-toolkit-rsc-cu13') or extra == 'extra-11-rsc-toolkit-rsc-cu12' and extra == 'extra-11-rsc-toolkit-rsc-cu13'" },
+    { name = "idna", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "multidict", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
+    { name = "propcache", marker = "sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32' and extra == 'extra-11-rsc-toolkit-cu12' or sys_platform == 'linux' and (extra == 'extra-11-rsc-toolkit-cu12' or extra == 'extra-11-rsc-toolkit-cu13') or extra == 'extra-11-rsc-toolkit-cu12' and extra == 'extra-11-rsc-toolkit-cu13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/75/16/e8be8e2fb175bbf41a0680381a319f1199fae256588241a2ac8677eafb49/yarl-1.25.1.tar.gz", hash = "sha256:03dd38de09bc213e9a8b29761eec33ee1d5318dac0e49d8af36e4d27830e23a7", size = 246245, upload-time = "2026-09-15T19:35:02.264Z" }
 wheels = [

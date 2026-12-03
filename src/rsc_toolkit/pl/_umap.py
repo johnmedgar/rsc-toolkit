@@ -1,26 +1,25 @@
-from matplotlib.axes import Axes
 import scanpy as sc
+from matplotlib.axes import Axes
 
 # Local imports
 from ._subplots import _empty_subplot
 
-
-__all__=["umap"]
+__all__ = ["umap"]
 
 
 def umap(
-        adata,
-        color: str | list[str] | None = None,
-        n_row: int | None = None,
-        n_col: int | None = None,
-        size: float = 5,
-        wspace: float = 0.5,
-        hspace: float = 0.25,
-        sharex: bool = False,
-        sharey: bool = False,
-        layout: str = 'constrained',
-        subplot_kw: dict | None = None,
-        **kwargs
+    adata,
+    color: str | list[str] | None = None,
+    n_row: int | None = None,
+    n_col: int | None = None,
+    size: float = 5,
+    wspace: float = 0.5,
+    hspace: float = 0.25,
+    sharex: bool = False,
+    sharey: bool = False,
+    layout: str = "constrained",
+    subplot_kw: dict | None = None,
+    **kwargs,
 ):
     """Wrapper for scanpy.pl.umap that creates plots using matplotlib.pyplot.subplots.
 
@@ -69,8 +68,19 @@ def umap(
     # Construct the subplot
     # Contains len(color) axes; any extra are deleted
     # The axes are returned flattened
-    fig, axs = _empty_subplot(n_plots=n_plots, n_row=n_row, n_col=n_col, width=size, height=size, wspace=wspace,
-                              hspace=hspace, sharex=sharex, sharey=sharey, layout=layout, subplot_kw=subplot_kw)
+    fig, axs = _empty_subplot(
+        n_plots=n_plots,
+        n_row=n_row,
+        n_col=n_col,
+        width=size,
+        height=size,
+        wspace=wspace,
+        hspace=hspace,
+        sharex=sharex,
+        sharey=sharey,
+        layout=layout,
+        subplot_kw=subplot_kw,
+    )
     # Single subplot may return Axes instead of array of Axes
     if isinstance(axs, Axes):
         axs = (axs,)

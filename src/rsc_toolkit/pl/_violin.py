@@ -1,28 +1,27 @@
-from matplotlib.axes import Axes
 import scanpy as sc
+from matplotlib.axes import Axes
 
 # Local imports
 from ._subplots import _empty_subplot
 
-
-__all__=["violin"]
+__all__ = ["violin"]
 
 
 def violin(
-        adata,
-        keys: str | list[str],
-        use: str | None = None,
-        n_row: int | None = None,
-        n_col: int | None = None,
-        width: float = 2,
-        height: float = 4,
-        wspace: float = 0.5,
-        hspace: float = 0.25,
-        sharex: bool = False,
-        sharey: bool = False,
-        layout: str = 'constrained',
-        subplot_kw: dict | None = None,
-        **violin_kw
+    adata,
+    keys: str | list[str],
+    use: str | None = None,
+    n_row: int | None = None,
+    n_col: int | None = None,
+    width: float = 2,
+    height: float = 4,
+    wspace: float = 0.5,
+    hspace: float = 0.25,
+    sharex: bool = False,
+    sharey: bool = False,
+    layout: str = "constrained",
+    subplot_kw: dict | None = None,
+    **violin_kw,
 ):
     """Wrapper for scanpy.pl.violin that creates plots using matplotlib.pyplot.subplots.
 
@@ -76,8 +75,19 @@ def violin(
     # Construct the subplot
     # contains len(color) axes; any extra are deleted
     # axes are returned flattened
-    fig, axs = _empty_subplot(n_plots=n_plots, n_row=n_row, n_col=n_col, width=width, height=height, wspace=wspace,
-                              hspace=hspace, sharex=sharex, sharey=sharey, layout=layout, subplot_kw=subplot_kw)
+    fig, axs = _empty_subplot(
+        n_plots=n_plots,
+        n_row=n_row,
+        n_col=n_col,
+        width=width,
+        height=height,
+        wspace=wspace,
+        hspace=hspace,
+        sharex=sharex,
+        sharey=sharey,
+        layout=layout,
+        subplot_kw=subplot_kw,
+    )
 
     # Single subplot may return Axes instead of array of Axes
     if isinstance(axs, Axes):
@@ -92,7 +102,7 @@ def violin(
             layer=use,
             ax=axs[i],
             show=False,
-            **violin_kw
+            **violin_kw,
         )
 
     return fig

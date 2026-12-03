@@ -1,43 +1,45 @@
-import matplotlib.pyplot as plt
 from typing import Any
 
+import matplotlib.pyplot as plt
 
-__all__ = ["plot_defaults","default_figsize","default_fontsize"]
+__all__ = ["default_figsize", "default_fontsize", "plot_defaults"]
 
 
 _DEFAULT_COLS: int = 3
-_PLOT_STYLE: str = 'tableau-colorblind10'
+_PLOT_STYLE: str = "tableau-colorblind10"
 _RCPARAMS: dict[str, Any] = {
-    'figure.figsize': (5, 5),
+    "figure.figsize": (5, 5),
     # Typography
-    'font.size': 10,
-    'axes.labelsize': 8,
-    'xtick.labelsize': 8,
-    'ytick.labelsize': 8,
-    'legend.fontsize': 8,
-    'font.family': 'sans-serif',
+    "font.size": 10,
+    "axes.labelsize": 8,
+    "xtick.labelsize": 8,
+    "ytick.labelsize": 8,
+    "legend.fontsize": 8,
+    "font.family": "sans-serif",
     # Line and Tick aesthetics
-    'axes.linewidth': 1,
-    'xtick.direction': 'out',
-    'ytick.direction': 'out',
-    'xtick.major.width': 1,
-    'ytick.major.width': 1,
-    'axes.spines.top': True,
-    'axes.spines.bottom': True,
-    'axes.spines.left': True,
-    'axes.spines.right': True,
+    "axes.linewidth": 1,
+    "xtick.direction": "out",
+    "ytick.direction": "out",
+    "xtick.major.width": 1,
+    "ytick.major.width": 1,
+    "axes.spines.top": True,
+    "axes.spines.bottom": True,
+    "axes.spines.left": True,
+    "axes.spines.right": True,
     # Output quality
-    'savefig.format': 'svg',
-    'savefig.dpi': 300,
-    'figure.dpi': 150
+    "savefig.format": "svg",
+    "savefig.dpi": 300,
+    "figure.dpi": 150,
 }
+
 
 def _default_cols() -> int:
     return _DEFAULT_COLS
 
+
 def plot_defaults(
-        style: str|None = None,
-        rcparams: dict[str,Any]|None = None,
+    style: str | None = None,
+    rcparams: dict[str, Any] | None = None,
 ) -> None:
     """Apply default plot settings to matplotlib.pyplot.rcParams.
 
@@ -63,7 +65,7 @@ def plot_defaults(
     plt.rcParams.update(_RCPARAMS)
 
 
-def default_figsize(figsize=None) -> tuple[float,float]|None:
+def default_figsize(figsize=None) -> tuple[float, float] | None:
     """Set or get the default figure size.
 
     Parameters
@@ -78,12 +80,12 @@ def default_figsize(figsize=None) -> tuple[float,float]|None:
         Else returns the default figure size.
     """
     if isinstance(figsize, (tuple, list)):
-        plot_defaults(rcparams={'figure.figsize': figsize})
+        plot_defaults(rcparams={"figure.figsize": figsize})
         return None
-    return _RCPARAMS['figure.figsize']
+    return _RCPARAMS["figure.figsize"]
 
 
-def default_fontsize(fontsize=None) -> int|None:
+def default_fontsize(fontsize=None) -> int | None:
     """Set or get the default font size.
 
     Parameters
@@ -98,7 +100,6 @@ def default_fontsize(fontsize=None) -> int|None:
         Else returns the default font size.
     """
     if isinstance(fontsize, int):
-        plot_defaults(rcparams={'font.size': fontsize})
+        plot_defaults(rcparams={"font.size": fontsize})
         return None
-    return _RCPARAMS['font.size']
-
+    return _RCPARAMS["font.size"]

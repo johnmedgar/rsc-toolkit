@@ -1,8 +1,9 @@
 import logging
+
 import anndata
 import numpy as np
-from lager import lager
 import rapids_singlecell as rsc
+from lager import lager
 
 logger = logging.getLogger(__name__)
 
@@ -21,11 +22,11 @@ def _filter_var(adata, var_key, filter_by, set_value=False):
 
         adata.var.loc[adata.var[filter_by], var_key] = set_value
 
-    elif isinstance(filter_by, (list,tuple)):
+    elif isinstance(filter_by, (list, tuple)):
         if not all(key in adata.var for key in filter_by):
             raise KeyError(filter_by)
 
-        #filter_by = [key for key in filter_by if key in adata.var_names]
+        # filter_by = [key for key in filter_by if key in adata.var_names]
 
         for key in filter_by:
             adata.var.loc[adata.var[key], var_key] = set_value
@@ -35,29 +36,31 @@ def _filter_var(adata, var_key, filter_by, set_value=False):
 
 @lager
 def _hvg_pearson_residuals(
-        adata: anndata.AnnData,
-        theta: int = 100,
-        clip: float | None = None,
-        n_top_genes: int = 1000,
-        check_values: bool = True,
-        batch: str | None = None, # batch -> batch_key
-        n_comps: int | None = 50,
-        use: str | None = None,   # use -> layer
-        var_exclude: str | list[str] | None = None,
-        **pca_kwargs
+    adata: anndata.AnnData,
+    theta: int = 100,
+    clip: float | None = None,
+    n_top_genes: int = 1000,
+    check_values: bool = True,
+    batch: str | None = None,  # batch -> batch_key
+    n_comps: int | None = 50,
+    use: str | None = None,  # use -> layer
+    var_exclude: str | list[str] | None = None,
+    **pca_kwargs,
 ) -> None:
     """Highly variable gene selection using pearson residuals"""
 
     # which is based on this paper:
     # Expects raw count data
-    rsc.pp.highly_variable_genes(adata,
-                                 n_top_genes=n_top_genes,
-                                 flavor="pearson_residuals",
-                                 theta=theta,
-                                 clip=clip,
-                                 batch_key=batch,
-                                 check_values=check_values,
-                                 layer=use)
+    rsc.pp.highly_variable_genes(
+        adata,
+        n_top_genes=n_top_genes,
+        flavor="pearson_residuals",
+        theta=theta,
+        clip=clip,
+        batch_key=batch,
+        check_values=check_values,
+        layer=use,
+    )
 
     # Filter hvg by keys in adata.var
     if var_exclude is not None:
@@ -67,24 +70,20 @@ def _hvg_pearson_residuals(
     adata_pca = adata[:, adata.var["highly_variable"]].copy()
 
     # Normalize HVG
-    rsc.pp.normalize_pearson_residuals(adata_pca,
-                                       theta=theta,
-                                       clip=clip,
-                                       check_values=check_values,
-                                       layer=use)
+    rsc.pp.normalize_pearson_residuals(
+        adata_pca, theta=theta, clip=clip, check_values=check_values, layer=use
+    )
     # PCA
     # mask="highly_variable" not needed because that is all of adata_pca
-    rsc.pp.pca(adata_pca,
-               n_comps=n_comps,
-               layer=use,
-               mask=None,
-               **pca_kwargs)
+    rsc.pp.pca(adata_pca, n_comps=n_comps, layer=use, mask=None, **pca_kwargs)
 
     # Move adata_pca from GPU to CPU memory
     rsc.get.anndata_to_CPU(adata_pca, convert_all=True)
 
     # Add normalization result to original adata
-    adata.uns["pearson_residuals_normalization"] = adata_pca.uns["pearson_residuals_normalization"]
+    adata.uns["pearson_residuals_normalization"] = adata_pca.uns[
+        "pearson_residuals_normalization"
+    ]
 
     # normalization_param = adata_pca.uns["pearson_residuals_normalization"]
     # normalization_dict = dict(**normalization_param, pearson_residuals_df=adata_pca.to_df()) # move to cpu before to_df?
@@ -92,27 +91,27 @@ def _hvg_pearson_residuals(
 
     # Zero-pad loadings to shape of original adata
     mask_var = adata.var["highly_variable"].to_numpy()
-    loadings = adata_pca.varm['PCs']
+    loadings = adata_pca.varm["PCs"]
     padded = np.zeros(shape=(adata.n_vars, loadings.shape[1]))
     padded[mask_var] = loadings
 
     # Add PCA results to original adata
     adata.varm["PCs"] = padded
-    adata.obsm['X_pca'] = adata_pca.obsm['X_pca']
-    adata.uns['pca'] = adata_pca.uns['pca']
+    adata.obsm["X_pca"] = adata_pca.obsm["X_pca"]
+    adata.uns["pca"] = adata_pca.uns["pca"]
 
 
 @lager
 def _hvg_cell_ranger(
-        adata: anndata.AnnData,
-        target_sum: float | None =1e4,
-        n_top_genes: int = 1000,
-        batch: str | None = None,
-        n_comps: int | None = 50,
-        use: str | None = None,
-        log: bool = True,
-        var_exclude: str | list[str] | None = None,
-        **pca_kwargs
+    adata: anndata.AnnData,
+    target_sum: float | None = 1e4,
+    n_top_genes: int = 1000,
+    batch: str | None = None,
+    n_comps: int | None = 50,
+    use: str | None = None,
+    log: bool = True,
+    var_exclude: str | list[str] | None = None,
+    **pca_kwargs,
 ) -> None:
     """Highly variable gene selection using cell_ranger flavor"""
 
@@ -125,22 +124,22 @@ def _hvg_cell_ranger(
     # Log transform
     rsc.pp.log1p(adata, layer="log1p")
     # Calculate HVG using flavor 'cell_ranger'
-    rsc.pp.highly_variable_genes(adata,
-                                 n_top_genes=n_top_genes,
-                                 flavor='cell_ranger',
-                                 batch_key=batch,
-                                 layer="log1p")
+    rsc.pp.highly_variable_genes(
+        adata,
+        n_top_genes=n_top_genes,
+        flavor="cell_ranger",
+        batch_key=batch,
+        layer="log1p",
+    )
 
     # Filter hvg by keys in adata.var
     if var_exclude is not None:
         _filter_var(adata, "highly_variable", var_exclude, set_value=False)
 
     # PCA
-    rsc.pp.pca(adata,
-               n_comps=n_comps,
-               layer="log1p",
-               mask="highly_variable",
-               **pca_kwargs)
+    rsc.pp.pca(
+        adata, n_comps=n_comps, layer="log1p", mask="highly_variable", **pca_kwargs
+    )
 
     # Remove layer if not requested to keep
     if not log:
@@ -149,15 +148,15 @@ def _hvg_cell_ranger(
 
 @lager
 def _hvg_seurat(
-        adata: anndata.AnnData,
-        target_sum: float | None = 1e4,
-        n_top_genes: int = 1000,
-        batch: str | None = None,
-        n_comps: int | None = 50,
-        use: str | None = None,
-        log: bool = True,
-        var_exclude: str | list[str] | None = None,
-        **pca_kwargs
+    adata: anndata.AnnData,
+    target_sum: float | None = 1e4,
+    n_top_genes: int = 1000,
+    batch: str | None = None,
+    n_comps: int | None = 50,
+    use: str | None = None,
+    log: bool = True,
+    var_exclude: str | list[str] | None = None,
+    **pca_kwargs,
 ) -> None:
     """Highly variable gene selection using seurat flavor"""
     # Copy layer to avoid applying transform to it
@@ -167,22 +166,18 @@ def _hvg_seurat(
     # Log transform
     rsc.pp.log1p(adata, layer="log1p")
     # Calculate HVG using flavor
-    rsc.pp.highly_variable_genes(adata,
-                                 n_top_genes=n_top_genes,
-                                 flavor='seurat',
-                                 batch_key=batch,
-                                 layer="log1p")
+    rsc.pp.highly_variable_genes(
+        adata, n_top_genes=n_top_genes, flavor="seurat", batch_key=batch, layer="log1p"
+    )
 
     # Filter hvg by keys in adata.var
     if var_exclude is not None:
         _filter_var(adata, "highly_variable", var_exclude, set_value=False)
 
     # PCA
-    rsc.pp.pca(adata,
-               n_comps=n_comps,
-               layer="log1p",
-               mask="highly_variable",
-               **pca_kwargs)
+    rsc.pp.pca(
+        adata, n_comps=n_comps, layer="log1p", mask="highly_variable", **pca_kwargs
+    )
 
     # Remove layer if not requested to keep
     if not log:
@@ -190,21 +185,21 @@ def _hvg_seurat(
 
 
 def hvg_recipe(
-        adata: anndata.AnnData,
-        flavor: str = "pearson_residuals",
-        n_comps: int | None = 50,
-        use: str | None = None,   # use -> layer
-        var_exclude: str | list[str] | None = None,
-        batch: str | None = None, # batch -> batch_key
-        # Cell ranger/Seurat specific
-        target_sum: float | None = 1e4,
-        n_top_genes: int = 1000,
-        log: bool = True,
-        # Pearson residuals specific
-        theta: int = 100,
-        clip: float | None = None,
-        check_values: bool = True,
-        **pca_kwargs
+    adata: anndata.AnnData,
+    flavor: str = "pearson_residuals",
+    n_comps: int | None = 50,
+    use: str | None = None,  # use -> layer
+    var_exclude: str | list[str] | None = None,
+    batch: str | None = None,  # batch -> batch_key
+    # Cell ranger/Seurat specific
+    target_sum: float | None = 1e4,
+    n_top_genes: int = 1000,
+    log: bool = True,
+    # Pearson residuals specific
+    theta: int = 100,
+    clip: float | None = None,
+    check_values: bool = True,
+    **pca_kwargs,
 ) -> None:
     """Highly variable gene selection.
 
@@ -272,27 +267,27 @@ def hvg_recipe(
     if flavor == "pearson_residuals":
         _hvg_pearson_residuals(
             adata,
-            theta = theta,
-            n_top_genes = n_top_genes,
-            batch = batch,
-            use = use,
-            clip = clip,
-            check_values = check_values,
-            n_comps = n_comps,
-            var_exclude = var_exclude,
-            **pca_kwargs
+            theta=theta,
+            n_top_genes=n_top_genes,
+            batch=batch,
+            use=use,
+            clip=clip,
+            check_values=check_values,
+            n_comps=n_comps,
+            var_exclude=var_exclude,
+            **pca_kwargs,
         )
 
     elif flavor == "cell_ranger":
         _hvg_cell_ranger(
             adata,
-            target_sum = target_sum,
+            target_sum=target_sum,
             n_top_genes=n_top_genes,
-            log = log,
-            batch = batch,
-            n_comps = n_comps,
-            var_exclude = var_exclude,
-            **pca_kwargs
+            log=log,
+            batch=batch,
+            n_comps=n_comps,
+            var_exclude=var_exclude,
+            **pca_kwargs,
         )
 
     elif flavor == "seurat":
@@ -304,7 +299,7 @@ def hvg_recipe(
             batch=batch,
             n_comps=n_comps,
             var_exclude=var_exclude,
-            **pca_kwargs
+            **pca_kwargs,
         )
     else:
         raise NotImplementedError(f"Flavor '{flavor}'")
