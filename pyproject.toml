@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "johnmedgar", email = "edgarjohnmichael@gmail.com" }
 ]
-requires-python = ">=3.12"
+requires-python = ">=3.14"
 license-files = ["LICENSE"]
 
 dependencies = [
@@ -15,14 +15,15 @@ dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.4.6",
     "scanpy[leiden]>=1.12.0",
+    "gputil",
 ]
 
 [project.optional-dependencies]
 cu13 = [
-    "rapids-singlecell-cu13[rapids] ; sys_platform == 'linux'",
+    "rapids-singlecell-cu13[rapids]>=0.18.1 ; sys_platform == 'linux'",
 ]
 cu12 = [
-    "rapids-singlecell-cu12[rapids] ; sys_platform == 'linux'",
+    "rapids-singlecell-cu12[rapids]>=0.18.1 ; sys_platform == 'linux'",
 ]
 
 [tool.uv]
@@ -35,6 +36,7 @@ conflicts = [
 
 [tool.uv.sources]
 lager = { git = "https://github.com/johnmedgar/Lager.git" }
+gputil = { git = "https://github.com/johnmedgar/gputil", tag = "v2.0.0"}
 
 [dependency-groups]
 dev = [
