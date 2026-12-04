@@ -1,6 +1,6 @@
 [project]
 name = "rsc-toolkit"
-version = "0.1.2"
+version = "0.1.3"
 description = "scRNA-seq analysis using rapids-singlecell"
 readme = "README.md"
 authors = [
@@ -11,13 +11,11 @@ license-files = ["LICENSE"]
 
 dependencies = [
     "lager",
-    "gputil",
+
 ]
 
-
 [tool.uv.sources]
-gputil = { git = "https://github.com/johnmedgar/gputil", tag = "v2.0.0"}
-lager = { git = "https://github.com/johnmedgar/Lager.git" }
+lager = { git = "https://github.com/johnmedgar/Lager.git", tag = "v0.4.1" }
 
 [dependency-groups]
 dev = [

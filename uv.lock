@@ -80,11 +80,6 @@ wheels = [
 ]
 
 [[package]]
-name = "gputil"
-version = "2.0.0"
-source = { git = "https://github.com/johnmedgar/gputil?tag=v2.0.0#add06e3410afe4e42c1f977811ccc1e182c436d1" }
-
-[[package]]
 name = "iniconfig"
 version = "2.3.1"
 source = { registry = "https://pypi.org/simple" }
@@ -323,10 +318,9 @@ wheels = [
 
 [[package]]
 name = "rsc-toolkit"
-version = "0.1.1"
+version = "0.1.3"
 source = { editable = "." }
 dependencies = [
-    { name = "gputil" },
     { name = "lager" },
 ]
 
@@ -338,10 +332,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [
-    { name = "gputil", git = "https://github.com/johnmedgar/gputil?tag=v2.0.0" },
-    { name = "lager", git = "https://github.com/johnmedgar/Lager.git" },
-]
+requires-dist = [{ name = "lager", git = "https://github.com/johnmedgar/Lager.git" }]
 
 [package.metadata.requires-dev]
 dev = [
