@@ -7,7 +7,7 @@ from lager import lager
 logger = logging.getLogger(__name__)
 
 
-__all__ = ["label_genes", "qc_recipe", "split_feature_var"]
+__all__ = ["label_genes", "qc_recipe", "split_features"]
 
 
 @lager
@@ -94,7 +94,7 @@ def label_genes(adata, **kwargs) -> None:
 
 
 @lager
-def split_feature_var(
+def split_features(
     adata: anndata.AnnData, var_key: str = "feature_types", keep: str = "gene"
 ) -> None:
     """For adata containing multiple modalities in adata.X, move to adata.obsm
@@ -144,6 +144,7 @@ def split_feature_var(
 def qc_recipe(
     adata: anndata.AnnData,
     qc_metrics: dict[str, str | list | tuple] | None = None,
+    min_counts: int = 1,
     min_cells: int = 3,
     min_genes: int = 100,
     use: str | None = None,  # use -> layer
@@ -172,6 +173,8 @@ def qc_recipe(
         Gene identifiers for QC metrics calculation. Default is {'mt':'MT-'} for mitochondrial genes.
         The key is the name of the column added to adata.var and the value is what is searched for.
         Other metrics could include "ribo":("RPS", "RPL") and "hb":"^HB[^(P)]".
+    min_counts : int
+        Filter genes with fewer than min_counts. Default is 1.
     min_cells : int
         Filter genes expressed in < min_cells cell. Default is 3.
     min_genes : int
@@ -194,6 +197,8 @@ def qc_recipe(
     None
         Applied inplace
     """
+    rsc.pp.filter_genes(adata, min_counts=min_counts)
+    
     if qc_metrics is None:
         qc_metrics = {"mt": "MT-", "ribo": ("RPS", "RPL"), "hb": "^HB[^(P)]"}
 
