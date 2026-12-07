@@ -204,6 +204,8 @@ def qc_recipe(
 
     # Add QC vars
     for key, val in qc_metrics.items():
+        if isinstance(val, list):
+            val = tuple(val)
         adata.var[key] = adata.var_names.str.startswith(val)
 
     # Calculate metrics for these genes

@@ -2,7 +2,7 @@ import json
 import re
 from pathlib import Path
 
-import anndata
+import anndata as ad
 import pandas as pd
 import scanpy as sc
 from lager import lager
@@ -64,11 +64,11 @@ def read_to_adata(
     gex_only: bool = True,
     make_unique: bool = True,
     file_prefix: str | None = None,
-) -> anndata.AnnData:
-    """Load file as `anndata.AnnData` object.
+) -> ad.AnnData:
+    """Load file as AnnData object.
 
     A wrapper for scanpy.read, scanpy.read_10x_h5, and scanpy.read_10x_mtx function to load
-    '.h5ad', or 10x-formatted '.h5', and '.mtx' files as anndata.AnnData objects.
+    '.h5ad', '.zarr', or 10x-formatted '.h5', and '.mtx' files as anndata.AnnData objects.
 
     Parameters
     ----------
@@ -109,8 +109,8 @@ def read_to_adata(
                 adata.var_names_make_unique()
             return adata
 
-        elif file_path.suffix == ".h5ad":
-            # Load the h5ad file
+        elif file_path.suffix in [".h5ad", ".zarr"]:
+            # Load the h5ad/zarr file
             return sc.read(file_path)
 
         else:
