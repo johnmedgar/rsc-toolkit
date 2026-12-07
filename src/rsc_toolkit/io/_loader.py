@@ -41,6 +41,8 @@ def _parse_mtx(
 
     # Make dict of arguments to send to scanpy.read_10x_mtx
     load_mtx = {}
+    # Select matrix file - necessary now that mtx and tsv are together
+    mtx_files = [f for f in mtx_files if "matrix.mtx" in f]
     # Get prefix eg. "SAMPLE_" from "SAMPLE_matrix.mtx"
     match = re.search(r"^(.*?)matrix\.mtx", mtx_files[0])
     if match:
@@ -97,7 +99,10 @@ def read_to_adata(
         if read_mtx is None:
             raise FileNotFoundError(file_path)
         return sc.read_10x_mtx(
-            file_path, gex_only=gex_only, make_unique=make_unique, **read_mtx
+            file_path,
+            gex_only=gex_only,
+            make_unique=make_unique,
+            **read_mtx
         )
 
     # Handles .h5 or .h5ad files
