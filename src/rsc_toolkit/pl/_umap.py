@@ -10,6 +10,7 @@ __all__ = ["umap"]
 def umap(
     adata,
     color: str | list[str] | None = None,
+    groups: str | list[str] | None = None,
     n_row: int | None = None,
     n_col: int | None = None,
     size: float = 5,
@@ -28,6 +29,9 @@ def umap(
     adata : anndata.AnnData
     color : str or list of str
         Keys for annotations of observations/cells or variables/genes, e.g., 'ann1' or ['ann1', 'ann2']. Default is None.
+    groups : str or list of str
+        Restrict to a few categories in categorical observation annotation.
+        The default is not to restrict to any groups
     n_row : int, optional
         Number of rows to plot. If n_row and n_col are None, a 3 column plot will be created. If one of n_row or
         n_col are provided, the other row/column value will be adjusted for the required number of save_plots. Default is None.
@@ -55,15 +59,23 @@ def umap(
     -------
     matplotlib.figure.Figure
     """
-    # If single subplot with or without color, make fig and return
     if color is None or isinstance(color, str):
         color = [color]
         n_plots = 1
-    # Else set rows and columns for multiple subplots
     elif isinstance(color, (list, tuple)):
         n_plots = len(color)
     else:
         raise TypeError(f"Argument color must be str or list of str, not {type(color)}")
+
+    if groups is None:
+        groups = [None for _ in range(n_plots)]
+    elif isinstance(groups, str):
+        assert len(color) == 1
+        groups = [groups]
+    elif isinstance(groups, (list, tuple)):
+        assert len(groups) == len(color)
+    else:
+        raise TypeError(f"Argument groups must be str or list of str, not {type(groups)}")
 
     # Construct the subplot
     # Contains len(color) axes; any extra are deleted
@@ -87,6 +99,13 @@ def umap(
 
     # Add to subplots
     for i, c in enumerate(color):
-        sc.pl.umap(adata, color=c, ax=axs[i], show=False, **kwargs)
+        sc.pl.umap(
+            adata,
+            color = c,
+            groups = groups[i],
+            ax = axs[i],
+            show=False,
+            **kwargs
+        )
 
     return fig
