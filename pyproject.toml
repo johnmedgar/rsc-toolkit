@@ -1,6 +1,6 @@
 [project]
 name = "rsc-toolkit"
-version = "0.1.7"
+version = "0.2.0"
 description = "scRNA-seq analysis using rapids-singlecell"
 readme = "README.md"
 authors = [

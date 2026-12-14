@@ -96,7 +96,7 @@ def label_genes(adata, **kwargs) -> None:
 @lager
 def split_features(
     adata: anndata.AnnData, var_key: str = "feature_types", keep: str = "gene"
-) -> None:
+) -> anndata.AnnData:
     """For adata containing multiple modalities in adata.X, move to adata.obsm
 
     Different modalities (features), like protein, ATAC, VDJ may be contained
@@ -115,7 +115,7 @@ def split_features(
 
     Returns
     -------
-    None
+    adata : anndata.AnnData
     """
     try:
         # Get all feature types
@@ -138,6 +138,7 @@ def split_features(
         logger.warning(
             f"Key '{var_key}' not in adata.var. Available keys: {', '.join(list(adata.var.keys()))}"
         )
+    return adata
 
 
 @lager
@@ -154,16 +155,16 @@ def qc_recipe(
     sim_doublet_ratio: float = 2.0,
     expected_doublet_rate: float = 0.05,
     stdev_doublet_rate: float = 0.02,
-) -> None:
+    rmv_doublets: bool = True,
+) -> anndata.AnnData:
     """Calculate QC metrics and filter cells/genes; doublet detection using Scrublet.
 
     Notes
     -----
-    - Doublets are scored but not filtered. Remove them using `adata = adata[adata.obs["predicted_doublet"] == False]`
-    after calling this function.
     - The QC metrics are calculated and added to adata but not used for filtering. To filter for high mito content
     (for example) use `adata = adata[adata.obs["pct_counts_mt"] < 20]` after calling this function.
     - Samples ARE filtered by `min_cells` and `min_genes`.
+    - Doublets are scored but their removal is optional
 
     Parameters
     ----------
@@ -182,7 +183,7 @@ def qc_recipe(
     use : str | None
         The layer to use when calculating QC metrics. When None, use adata.X. Default is None.
     log : bool
-        Set to False to skip computing log1p transformed annotations when calculating QC metrics. Default is True.
+        Set False to skip computing log1p transformed annotations when calculating QC metrics. Default is True.
     batch : str | None
         Key in adata.obs containing batch information. If set, Scrublet will be applied per batch. Default is None.
     sim_doublet_ratio : float
@@ -191,6 +192,8 @@ def qc_recipe(
         See `rapids_singlecell.pp.scrublet`. Default is 0.05.
     stdev_doublet_rate : float
         See `rapids_singlecell.pp.scrublet`. Default is 0.02.
+    rmv_doublets : bool
+        Remove doublets. Default is True.
 
     Returns
     -------
@@ -226,3 +229,10 @@ def qc_recipe(
         expected_doublet_rate=expected_doublet_rate,
         stdev_doublet_rate=stdev_doublet_rate,
     )
+    if rmv_doublets:
+        n_doublets = int(adata.obs["predicted_doublet"].sum())
+        adata = adata[adata.obs["predicted_doublet"] == False]
+        print(f"Scrublet: removed {n_doublets} doublets")
+
+    return adata
+
