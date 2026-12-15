@@ -1,6 +1,6 @@
 [project]
 name = "rsc-toolkit"
-version = "0.2.0"
+version = "0.2.1"
 description = "scRNA-seq analysis using rapids-singlecell"
 readme = "README.md"
 authors = [
@@ -10,8 +10,11 @@ requires-python = ">=3.14"
 license-files = ["LICENSE"]
 
 dependencies = [
+    "anndata>=0.10",
     "lager",
-
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scipy>=1.11",
 ]
 
 [tool.uv.sources]
