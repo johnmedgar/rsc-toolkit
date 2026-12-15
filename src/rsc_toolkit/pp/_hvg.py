@@ -2,8 +2,9 @@ import logging
 
 import anndata
 import numpy as np
-import rapids_singlecell as rsc
 from lager import lager
+
+from .._rapids import import_rsc
 
 logger = logging.getLogger(__name__)
 
@@ -48,6 +49,7 @@ def _hvg_pearson_residuals(
     **pca_kwargs,
 ) -> None:
     """Highly variable gene selection using pearson residuals"""
+    rsc = import_rsc()
 
     # which is based on this paper:
     # Expects raw count data
@@ -114,6 +116,7 @@ def _hvg_cell_ranger(
     **pca_kwargs,
 ) -> None:
     """Highly variable gene selection using cell_ranger flavor"""
+    rsc = import_rsc()
 
     # Only consider genes with more than one count
     rsc.pp.filter_genes(adata, min_counts=1)
@@ -159,6 +162,7 @@ def _hvg_seurat(
     **pca_kwargs,
 ) -> None:
     """Highly variable gene selection using seurat flavor"""
+    rsc = import_rsc()
     # Copy layer to avoid applying transform to it
     adata.layers["log1p"] = adata.layers[use].copy()
     # Normalize total counts per cell

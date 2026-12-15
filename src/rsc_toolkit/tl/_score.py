@@ -1,7 +1,8 @@
 # import numpy as np
 # from scipy.sparse import csr_matrix
-import rapids_singlecell as rsc
 from lager import lager
+
+from .._rapids import import_rsc
 
 # import cupy as cp                               # Installed with rsc
 # from cuml.metrics import pairwise_distances     # Installed with rsc
@@ -44,6 +45,7 @@ def gene_scores(
     -------
     None
     """
+    rsc = import_rsc()
     if isinstance(var_keys, str):
         if not var_keys in adata.var:
             raise KeyError(var_keys)

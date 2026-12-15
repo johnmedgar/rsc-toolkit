@@ -12,8 +12,11 @@ license-files = ["LICENSE"]
 dependencies = [
     "anndata>=0.10",
     "lager",
+    "matplotlib>=3.11.2",
     "numpy>=2.0",
     "pandas>=2.2",
+    "rapids-singlecell-cu13[rapids] ; sys_platform == 'linux'",
+    "scanpy<1.13",
     "scipy>=1.11",
 ]
 

@@ -7,7 +7,10 @@ import pandas as pd
 import scanpy as sc
 from lager import lager
 
-__all__ = ["load_gene_list", "read_to_adata", "resolve_path"]
+__all__ = ["load_gene_list", "load_hgnc", "read_to_adata", "resolve_path"]
+
+# Columns of the HGNC complete set used to harmonize gene names
+HGNC_COLUMNS = ["symbol", "prev_symbol", "alias_symbol", "ensembl_gene_id"]
 
 
 def _parse_mtx(
@@ -161,6 +164,28 @@ def resolve_path(path: Path | str, exists=False, make=False) -> Path:
         path.mkdir(parents=True, exist_ok=True)
 
     return path
+
+
+@lager
+def load_hgnc(file_path: str | Path) -> pd.DataFrame:
+    """Read the gene name columns of a local HGNC table.
+
+    Reads `hgnc_complete_set.txt`, a tab-separated file from
+    https://www.genenames.org/download/. Nothing is downloaded.
+
+    Parameters
+    ----------
+    file_path
+        Path to the HGNC table.
+
+    Returns
+    -------
+    hgnc
+        One row per approved gene with the columns `symbol`, `prev_symbol`,
+        `alias_symbol` and `ensembl_gene_id`, as strings. Previous and alias
+        symbols hold several names separated by "|". Missing values are NaN.
+    """
+    return pd.read_csv(file_path, sep="\t", usecols=HGNC_COLUMNS, dtype=str)
 
 
 def load_gene_list(file_path: str | Path, key: str | None = None) -> list:

@@ -1,8 +1,9 @@
 import logging
 
 import anndata
-import rapids_singlecell as rsc
 from lager import lager
+
+from .._rapids import import_rsc
 
 logger = logging.getLogger(__name__)
 
@@ -200,6 +201,7 @@ def qc_recipe(
     None
         Applied inplace
     """
+    rsc = import_rsc()
     rsc.pp.filter_genes(adata, min_counts=min_counts)
     
     if qc_metrics is None:
