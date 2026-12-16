@@ -46,8 +46,8 @@ def harmonize_genes(
     Suffixes added by `var_names_make_unique`, like "MATR3-1", are never
     stripped, as they mark distinct genes. Genes that end up with the same
     name are summed. That needs raw counts in `X` and no layers, which may hold
-    transformed values that can't be summed. When no genes share a name, `X`
-    and the layers are kept as they are.
+    transformed values that can't be summed. When no genes share a name, the
+    values of `X` and the layers are unchanged.
 
     Parameters
     ----------
@@ -74,7 +74,9 @@ def harmonize_genes(
         A new AnnData with the summed `X`, and copies of the layers, `obs`,
         `obsm`, `obsp` and `uns`. `varm` and `varp` are dropped. `var` holds
         the `original_name`, extracted Ensembl ID (`gene_ids`, "" if missing)
-        and rule (`harmonized_by`) of each gene, joined by "|" for summed genes.
+        and rule (`harmonized_by`) of each gene. For summed genes, each column
+        holds its unique non-empty values joined by "|", so the columns don't
+        line up by position, e.g. three names may have two IDs and one rule.
 
     Raises
     ------
